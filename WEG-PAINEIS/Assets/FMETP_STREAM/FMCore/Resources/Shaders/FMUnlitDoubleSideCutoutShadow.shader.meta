@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c37c4cee382794d9cb8dcf0936c45c34
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Resources/Shaders/FMUnlitDoubleSideCutoutShadow.shader
+  uploadId: 829810

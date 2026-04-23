@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 299926c47c5394c3c865db5a14962229
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Resources/Shaders/FMConvertYUV2RGB.shader
+  uploadId: 829810

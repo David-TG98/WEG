@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f170f18084c72347913149b920585de, type: 3}
+  m_Name: SO_CableData
+  m_EditorClassIdentifier: 
+  prefab_verticalCShape: {fileID: 6295627969135603609, guid: 09c5fc324875fce4bb794f2f636bdfe4, type: 3}
+  prefab_horizontalCShape: {fileID: 4854906155593602347, guid: f7057211d4f96e941802247261c5405e, type: 3}
+  prefab_sShape: {fileID: 4854906155593602347, guid: 3938a1877becf8d4bb82f1c9f1dd7deb, type: 3}
+  prefab_sShape2: {fileID: 4854906155593602347, guid: a1b81adf70d01794eb2f0127a1783724, type: 3}
+  prefab_barraVA: {fileID: 6295627969135603609, guid: 0fb521c76af471d4fb7e61fcfe88d46f, type: 3}
+  prefab_horizontalArc: {fileID: 4854906155593602347, guid: acfb37baff413c94089ac4073ba456ad, type: 3}
+  prefab_horizontalArc2: {fileID: 4854906155593602347, guid: f7763a7173ee34b49a45b5d3b516bb42, type: 3}
+  localXRange: 0
+  invisibleMaterial: {fileID: 2100000, guid: adb8df81a72b7a64482e980ed43a13d0, type: 2}
+  wireColorGradients:
+  - connectionType: 0
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0, g: 0, b: 0, a: 1}
+      key1: {r: 0, g: 0, b: 0, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 65535
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+  - connectionType: 1
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.3433962, g: 0.3433962, b: 0.3433962, a: 1}
+      key1: {r: 0.34509805, g: 0.34509805, b: 0.34509805, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+  - connectionType: 2
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.4293257, g: 0.9098039, b: 0.30588236, a: 1}
+      key1: {r: 0.866098, g: 0.90943396, b: 0.30714837, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 231
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+  - connectionType: 3
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.10980393, g: 0.31764707, b: 0.5568628, a: 1}
+      key1: {r: 0.10980392, g: 0.31764707, b: 0.5568628, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+  drag: 0.1
+  verletIterations: 1
+  solverIterations: 1

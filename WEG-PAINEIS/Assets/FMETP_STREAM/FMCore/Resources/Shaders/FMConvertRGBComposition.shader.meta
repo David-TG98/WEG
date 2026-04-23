@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e2454a93ea27b47108d0e39f43b7aa85
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Resources/Shaders/FMConvertRGBComposition.shader
+  uploadId: 829810

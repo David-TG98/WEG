@@ -1,0 +1,54 @@
+﻿Key,Type,Desc,Portuguese (Brazil),English,Spanish,Chinese,Tamil
+Activities,Text,,Atividades,Activities,Actividades,活动,ெசயல்பாடுகள்
+Activity Group,Text,,Grupo de atividades,Activity groups,Grupos de actividad,活动组,ெசயல்பாட்டுக் குழுக்கள்
+Aguardando início da atividade,Text,,Aguardando inicio da atividade,Waiting for activity to start,Esperando el inicio de la actividad,等待活动开始,செயல்பாடு தொடங்குவதைக் காத்திருக்கிறது
+Available Activities,Text,,Atividades disponíveis,Available activities,Actividades disponibles,可用活动,கிடைக்கும் செயல்பாடுகள்
+Available Students,Text,,Estudantes disponíveis,Available students,Estudiantes disponibles,可用的学生,கிடைக்கும் மாணவர்கள்
+Cables,Text,,Cabos,Cables,Cables,电缆,கேபிள்கள்
+Cameras,Text,,Cameras,Cameras,Cámaras,相机,ேகமராக்கள்
+Cancel,Text,,Cancelar,Cancel,Cancelar,取消,ரத்து செய்
+Classroom,Text,,Sala de aula,Classroom,Sala de clase,课堂,வகுப்பறை
+Components,Text,,Componentes,Components,Componentes,组件,கூறுகள்
+Create Activity Group,Text,,Criar Grupo de Atividades,Create Activity Groups,Crear Grupo de Actividades,创建活动组,செயல்பாட்டுக் குழுவை உருவாக்கவும்
+Current Activity,Text,,Atividade atual,Current activity,Actividad actual,当前活动,தற்போதைய செயல்பாடு
+Difficulty,Text,,Dificuldade,Difficulty,Dificuldad,困难,சிரமம்
+Do you want to delete?,Text,,Deseja deletar?,Do you want to delete?,¿Quieres borrar?,你想删除吗？,நீக்க வேண்டுமா?
+Edit Activity,Text,,Editar atividade,Edit activity,Editar actividad,編輯活動,திருத்த செயல்பாடு
+Edit Evaluation,Text,,Edição de avaliação,Evaluation edit,Edición de prueba,试用版,சோதனை பதிப்பு
+Enter,Text,,Enter,Enter,Enter,回车键,Enter
+Enter Activity Group Name,Text,,Insira o nome do grupo de atividades...,Enter activity group name...,Introduzca el nombre del grupo de actividades...,输入活动组名称...,ெசயல்பாட்டுக் குழுவின் பெயரை உள்ளிடவும்...
+Enter Name,Text,,Insira o nome...,Enter name...,Ingrese nombre...,输入名字...,ெபயரை உள்ளிடுக...
+Enter Weg Id,Text,,Insira o Id WEG...,Enter WEG Id...,Ingrese el Id. WEG...,输入 Weg ID...,Weg Id ஐ உள்ளிடவும்...
+Exam,Text,,Exame,Exam,Examen,考试,ேதர்வு
+Exit,Text,,Sair,Exit,Salir,出口,ெவளியேறு
+Finish,Text,,Finalizar,Finish,Finalizar,完成,முடிக்க
+Font,TextMeshPFont,,Poppins-Regular SDF,Poppins-Regular SDF,Poppins-Regular SDF,NotoSansSC-Medium SDF,NotoSansTamil-Regular SDF
+Font Non Bold,TextMeshPFont,,Poppins-Medium SDF,Poppins-Medium SDF,Poppins-Medium SDF,NotoSansSC-Regular SDF,NotoSansTamil-Regular SDF
+General,Text,,Geral,General,General,总体,பொதுவானது
+Incorrect Cables,Text,,Cabos incorretos,Incorrect Cables,Cables incorrectos,错误的电缆,தவறான கேபிள்கள்
+Incorrect Components,Text,,Componentes incorretos,Incorrect Components,Componentes incorrectos,错误的组件,தவறான கூறுகள்
+Mode,Text,,Modo,Mode,Modo,模式,பயன்முறை
+Name,Text,,Nome,Name,Nombre,姓名,ெபயர்
+New Activity Group,Text,,Novo Grupo,New Group,Nuevo Grupo,新活动组,புதிய செயல்பாட்டுக் குழு
+New Classroom,Text,,Nova sala de aula,New classroom,Nueva sala de clase,新教室,புதிய வகுப்பறை
+New Student,Text,,Novo estudante,New student,Nuevo estudiante,新生,புதிய மாணவர்
+New evaluation,Text,,Nova avaliação,New evaluation,Nueva evaluación,新评价,புதிய மதிப்பீடு
+Next,Text,,Próximo,Next,Siguiente,下一个,அடுத்து
+Object In Use,Text,,"Objeto já está em uso, não é possível deletar!","Object is already in use, cannot be deleted!","¡El objeto ya está en uso, no se puede eliminar!",对象已被使用，无法删除!,"பொருள் ஏற்கனவே பயன்பாட்டில் உள்ளது, நீக்க முடியாது!"
+Object In Use Cannot Edit,Text,,"Objeto já está em uso, não é possível editar!","Object in use, cannot be edited!","El objeto ya está en uso, ¡no se puede editar!",对象已在使用中，无法编辑!,"பொருள் ஏற்கனவே பயன்பாட்டில் உள்ளது, திருத்த முடியாது!"
+Ok,Text,,Ok,Ok,Ok,好的,சரி
+Poppins-Bold SDF,TextMeshPFont,,Poppins-Regular SDF,Poppins-Regular SDF,Poppins-Regular SDF,NotoSansSC-Medium SDF,NotoSansTamil-Regular SDF
+Practice,Text,,Prática,Practice,Práctica,实践,பயிற்சி
+Project,Text,,Projeto,Project,Proyecto,项目,திட்டம்
+Projeto,Text,,Projeto,Project,Proyecto,项目,திட்டம்
+Resultados,Text,,Resultados,Results,Resultados,结果,முடிவுகள்
+Score,Text,,Pontuação,Score,Puntaje,分数,மதிப்பெண்
+Selected Activities,Text,,Atividades Selecionadas,Selected Activities,Actividades Disponibles,可用活动,கிடைக்கும் செயல்பாடுகள்
+Selected Students,Text,,Estudantes selecionados,Selected students,Estudiantes seleccionados,选定的学生,தேர்ந்தெடுக்கப்பட்ட மாணவர்கள்
+Start,Text,,Iniciar,Start,Comenzar,开始,தொடங்கு
+Stop,Text,,Parar,Stop,Parar,停止,நிறுத்து
+Student,Text,,Estudante,Student,Estudiante,学生,மாணவர்
+Students,Text,,Estudantes,Students,Estudiantes,学生,மாணவர்கள்
+Time spent,Text,,Tempo gasto,Time spent,Tiempo usado,所花费的时间,ெசலவிட்ட நேரம்
+View,Text,,Ver,View,Ver,看法,காண்க
+Weg Id,Text,,Id WEG,WEG Id,Id WEG,WEG 编号,WEG ஐடி

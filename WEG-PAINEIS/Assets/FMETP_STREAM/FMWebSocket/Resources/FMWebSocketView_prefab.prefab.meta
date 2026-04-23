@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 965e87401e2244be68d34503133aee66
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMWebSocket/Resources/FMWebSocketView_prefab.prefab
+  uploadId: 829810

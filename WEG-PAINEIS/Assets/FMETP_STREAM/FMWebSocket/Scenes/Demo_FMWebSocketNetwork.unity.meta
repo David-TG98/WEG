@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c184fc37da160436b8f2d9e1c9dd8f6e
+timeCreated: 1564150109
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMWebSocket/Scenes/Demo_FMWebSocketNetwork.unity
+  uploadId: 829810

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: eaf38b5d0ccf743c3915639ad02a9f96
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMMedia/Scripts/FMDesktop/FMDesktopCore.cs
+  uploadId: 829810

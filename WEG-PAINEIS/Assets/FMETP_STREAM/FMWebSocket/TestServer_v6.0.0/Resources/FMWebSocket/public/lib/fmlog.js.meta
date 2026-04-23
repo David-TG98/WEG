@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: abe2b51d3d1dd4135adcc691fc7e870d
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMWebSocket/TestServer_v6.0.0/Resources/FMWebSocket/public/lib/fmlog.js
+  uploadId: 829810

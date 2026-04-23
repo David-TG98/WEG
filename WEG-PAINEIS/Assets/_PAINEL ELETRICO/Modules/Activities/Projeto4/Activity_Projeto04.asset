@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a1ae0736c871ee408f12ea639bac333, type: 3}
+  m_Name: Activity_Projeto04
+  m_EditorClassIdentifier: 
+  id: 4
+  projectIcon: {fileID: 21300000, guid: 9c259cbb06df7e54cadfe6f409f3f4f5, type: 3}
+  blueprints:
+  - {fileID: 21300000, guid: 83278f6d1c85e5c4394b15e99d54cafc, type: 3}
+  - {fileID: 21300000, guid: 3399b76d9cddb264f9c2ffc01d830ec3, type: 3}
+  - {fileID: 21300000, guid: 924c4bc7ad8e53b408aceeeb424601c0, type: 3}
+  - {fileID: 21300000, guid: 27188925e02230c45bd065c1f55ba253, type: 3}
+  - {fileID: 21300000, guid: 7c59a8e1b31b8c64bba41005a3a6209f, type: 3}
+  - {fileID: 21300000, guid: d7f2c5f2fe1ff4a4eaf1ca563bf52454, type: 3}
+  cableConnections:
+  - inCode: Q1:1
+    outCode: F1:1
+  - inCode: Q1:3
+    outCode: F2:1
+  - inCode: Q1:5
+    outCode: F3:1
+  - inCode: BARRA:L1
+    outCode: Q1:2
+  - inCode: BARRA:L2
+    outCode: Q1:4
+  - inCode: BARRA:L3
+    outCode: Q1:6
+  - inCode: F1:2
+    outCode: A1:R/L1
+  - inCode: F2:2
+    outCode: A1:S/L2
+  - inCode: F3:2
+    outCode: A1:T/L3
+  - inCode: A1:PE
+    outCode: BARRA:TERRA
+  - inCode: A1:U/T1
+    outCode: BARRA:U
+  - inCode: A1:V/T2
+    outCode: BARRA:V
+  - inCode: A1:W/T3
+    outCode: BARRA:W
+  - inCode: F1:2
+    outCode: Q2:1
+  - inCode: F2:2
+    outCode: Q2:3
+  - inCode: Q2:4
+    outCode: Q2:5
+  - inCode: Q2:2
+    outCode: T1:1
+  - inCode: Q2:6
+    outCode: T1:4
+  - inCode: T1:3
+    outCode: T1:2
+  - inCode: BARRA:TERRA
+    outCode: T1:8
+  - inCode: T1:11
+    outCode: T1:9
+  - inCode: T1:12
+    outCode: Q3:1
+  - inCode: Q3:2
+    outCode: H3:X1
+  - inCode: H3:X1
+    outCode: S5:23
+  - inCode: S5:12
+    outCode: KAS1:A1
+  - inCode: S5:23
+    outCode: KAS1:03
+  - inCode: KAS1:04
+    outCode: KA3:13
+  - inCode: KA3:14
+    outCode: TE1:XV:3
+  - inCode: TE1:XV:PE
+    outCode: BARRA:TERRA
+  - inCode: KA3:13
+    outCode: KA3:A1
+  - inCode: KA3:A1
+    outCode: A1:4
+  - inCode: A1:5
+    outCode: KA2:A1
+  - inCode: A1:4
+    outCode: KA2:43
+  - inCode: KA2:44
+    outCode: H1:X1
+  - inCode: KA2:43
+    outCode: A1:3
+  - inCode: A1:2
+    outCode: S2:11
+  - inCode: S2:12
+    outCode: S1:13
+  - inCode: S2:12
+    outCode: KA1:13
+  - inCode: S1:14
+    outCode: KA1:14
+  - inCode: S1:14
+    outCode: KA1:A1
+  - inCode: A1:1
+    outCode: H2:X1
+  - inCode: H2:X2
+    outCode: KA1:A2
+  - inCode: KA1:A2
+    outCode: H1:X2
+  - inCode: H1:X2
+    outCode: KA2:A2
+  - inCode: KA2:A2
+    outCode: KA3:A2
+  - inCode: KA3:A2
+    outCode: TE1:XV:6
+  - inCode: TE1:XV:6
+    outCode: KAS1:A2
+  - inCode: KAS1:A2
+    outCode: H3:X2
+  - inCode: H3:X2
+    outCode: T1:8
+  connectionsCSV: {fileID: 4900000, guid: 4b02a5a706c8f4b4d9777c042e3551c5, type: 3}

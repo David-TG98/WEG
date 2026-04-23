@@ -1,0 +1,2252 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Generated file, do not modify, your changes will be overwritten (use AssetPostprocessor.OnGeneratedCSProject) -->
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{07AC4A00-FEF9-1640-704A-97258CB311AB}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>.</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoWarn>0169;USG0001</NoWarn>
+    <DefineConstants>UNITY_6000_0_59;UNITY_6000_0;UNITY_6000;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_ENGINE_CODE_STRIPPING;ENABLE_ONSCREEN_KEYBOARD;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;ENABLE_MARSHALLING_TESTS;ENABLE_VIDEO;ENABLE_NAVIGATION_OFFMESHLINK_TO_NAVMESHLINK;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_ACCESSIBILITY;TEXTCORE_1_0_OR_NEWER;EDITOR_ONLY_NAVMESH_BUILDER_DEPRECATED;PLATFORM_ANDROID;UNITY_ANDROID;UNITY_ANDROID_API;ENABLE_EGL;ENABLE_NETWORK;ENABLE_RUNTIME_GI;ENABLE_CRUNCH_TEXTURE_COMPRESSION;UNITY_CAN_SHOW_SPLASH_SCREEN;UNITY_HAS_GOOGLEVR;UNITY_HAS_TANGO;ENABLE_SPATIALTRACKING;ENABLE_ETC_COMPRESSION;PLATFORM_EXTENDS_VULKAN_DEVICE;PLATFORM_HAS_MULTIPLE_SWAPCHAINS;UNITY_ANDROID_SUPPORTS_SHADOWFILES;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;PLATFORM_EXTENDS_VULKAN_PIPELINE_CACHE;PLATFORM_SUPPORTS_SPLIT_GRAPHICS_JOBS;PLATFORM_HAS_ADDITIONAL_API_CHECKS;PLATFORM_HAS_BUGGY_MSAA_RESOLVE;ENABLE_UNITYADS_RUNTIME;UNITY_UNITYADS_API;ENABLE_MONO;NET_STANDARD_2_0;NET_STANDARD;NET_STANDARD_2_1;NETSTANDARD;NETSTANDARD2_1;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_INPUT_SYSTEM;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;TEXTCORE_TEXT_ENGINE_1_5_OR_NEWER;EPO_DOTWEEN;URP_OUTLINE;TextMeshPro;OVR_DISABLE_HAND_PINCH_BUTTON_MAPPING;FMETP_URP;ISDK_OPENXR_HAND;USE_INPUT_SYSTEM_POSE_CONTROL;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoConfig>true</NoConfig>
+    <NoStdLib>true</NoStdLib>
+    <AddAdditionalExplicitAssemblyReferences>false</AddAdditionalExplicitAssemblyReferences>
+    <ImplicitlyExpandNETStandardFacades>false</ImplicitlyExpandNETStandardFacades>
+    <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ProjectTypeGuids>{E097FAD1-6243-4DAD-9C02-E9B9EFC3FFC1};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <UnityProjectGenerator>Package</UnityProjectGenerator>
+    <UnityProjectGeneratorVersion>2.0.23</UnityProjectGeneratorVersion>
+    <UnityProjectGeneratorStyle>Legacy</UnityProjectGeneratorStyle>
+    <UnityProjectType>Game:1</UnityProjectType>
+    <UnityBuildTarget>Android:13</UnityBuildTarget>
+    <UnityVersion>6000.0.59f2</UnityVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Analyzer Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
+    <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
+    <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Assets\GameEvents\Custom\References\MotorConfigReference.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\ResourceManager.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\GoogleTranslation.cs" />
+    <Compile Include="Assets\Components\AppManager\ActivityManagerBase.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitScreenLine.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintFill.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_2DToolKit_Sprite.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\WebcamManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IHitTriangle.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyHardnessRandom.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Schemes\SO_MotorScheme.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwReader.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMNetworkFunction.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMVPXCorePlatformWindows.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwCommon.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_Parameters.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwReadColorEvent.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\FMPCStreamDecoder.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Required\Scripts\CwCommon.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Scripts\CFX_ShurikenThreadFix.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMDataStream.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHash.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Draggable.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\PaintingActivityContentDTI.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyTextureRandom.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_VideoPlayer.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_NGUI_Texture.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\ActivityContentBaseDTI.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableTexture.cs" />
+    <Compile Include="Assets\Components\CameraControl\Scripts\CameraControlBehaviour.cs" />
+    <Compile Include="Assets\Scripts\OVRInputManager.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMOPUSCore.cs" />
+    <Compile Include="Assets\FMETP_STREAM\Common\Scripts\Tools\FMApplicationLog.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\DemoScreenshot.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwMask.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwDestroyer.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Spawn System\CFX_SpawnSystem.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwButtonRedoAll.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwChangeCounterText.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCloneMirror.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintingInfoVariableView.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\ColliderRevest.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LocalizeDropdown.cs" />
+    <Compile Include="Assets\Scripts\Tools\AddDraggablePreset.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMAOMCorePlatformAndroidMC.cs" />
+    <Compile Include="Assets\FMETP_STREAM\Common\Scripts\Tools\FMCoreTools.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwSlot.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Required\Scripts\CwEditor.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\WiringDTI.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_Child.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IHit.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\EventCallback.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyHardnessPressure.cs" />
+    <Compile Include="Assets\Scripts\PlayerResetPosition.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwTextureHash.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMOPUSCorePlatformWebGL.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_NGUI_Sprite.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwChannelCounterText.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\FMMicrophone.cs" />
+    <Compile Include="Assets\Screenshots\TakeEditorPicture.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHashedMaterial.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\RegisterGlobalParameters.cs" />
+    <Compile Include="Assets\Scripts\ManualRotation.cs" />
+    <Compile Include="Assets\Components\CameraControl\Scripts\CameraControlController.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPointerTouch.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\StringObfuscator.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Carcaca.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\Demo\FMNetwork_DemoAnimation.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Networking\NetworkAction\NetworkActionClient.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyScaleRandom.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\MeshColliderTickness.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMDesktop\FMDesktopCore.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwGenerateMask.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\LocalizationParamsManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPointConnector.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCoord.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\SceneManager_helper.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\TranslationJob_Main.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaCore.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwCameraPivot.cs" />
+    <Compile Include="Assets\_PINTURA\Heatmaps\HeatmapView.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\InteractableObject.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\RegisterCallback_AllowSyncFromGoogle.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Events\Game Events\PaintResultsGameEvent.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Networking\NetworkAction\NetworkActionDemo.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwPaintAction.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableTextureMonitor.cs" />
+    <Compile Include="Assets\Components\AppManager\ActivityManagerPainting.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\TranslationJob_POST.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\AutoChangeCultureInfo.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\RealTimeTranslation.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitBetween.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwDemoButton.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Extras\Scripts\CwRenderTextureManager.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMJPEGCorePlatformCommon.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\ConnectionsManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintReplace.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwUndoAction.cs" />
+    <Compile Include="Assets\GameEvents\Custom\References\PaintResultsReference.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Interfaces\IInteractable.cs" />
+    <Compile Include="Assets\_PINTURA\Heatmaps\Heatmap.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitScreenBase.cs" />
+    <Compile Include="Assets\Scripts\ConfigPintura.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyOpacityRandom.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitThrough.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\SetLanguage.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyColorRandom.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyPositionRandom.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageData.cs" />
+    <Compile Include="Assets\Scripts\Tools\EditorWindow_FBXChildToPrefab.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSource.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMJPEGCorePlatformWebGL.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwVrTool.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_TextMeshPro_Label.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\CustomLocalizeCallback.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\CallbackNotification.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMVPXCorePlatformCommon.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\LargeFileDecoder.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintingPartStats.cs" />
+    <Compile Include="Assets\UI\Scripts\UIFeedback\UIFeedback_TXTColorHightlight.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Parafuso.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Extras\Scripts\CwFollow.cs" />
+    <Compile Include="Assets\Scripts\ChildOrganizer.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwChangeCounter.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_TextMesh.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMZip\Scripts\FMZipHelper.cs" />
+    <Compile Include="Assets\_PINTURA\OFFLINE_BUILD\OfflineActivityView_Painting.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMVPXCorePlatformWebGL.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Interfaces\IClickable.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_Sources.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\GameViewEncoder.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\CameraChangeRequestDTI.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Networking\NetworkAction\NetworkActionServer.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwColorCounterFill.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\RTLFixer.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwToggleScript.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableTextureMonitorMask.cs" />
+    <Compile Include="Assets\FMETP_STREAM\Common\Scripts\Loom.cs" />
+    <Compile Include="Assets\Scripts\TimerController.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\AlavancaMovement.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\WebSocket\FMWebSocketManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IHitQuad.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwLightIntensity.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCommandReplace.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceAsset.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\MicEncoder.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\TouchDecoder.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX_Demo_RandomDir.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_Targets.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\AudioEncoder.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\Interactive\WorldSpaceButton\OffScreenTrigger.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintingHandController.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityUI_RawImage.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\EnergySaving\FPSManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwBlendMode.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Events\Game Events\MotorConfigGameEvent.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitScreenFill.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\Debug\FMWebSocketNetwork_debug.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Events\Responses\PaintResultsUnityEvent.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Configurables\PersistentStorage.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMClient.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCommon.cs" />
+    <Compile Include="Assets\Scripts\Tools\GridOrganizer.cs" />
+    <Compile Include="Assets\CW\Shared\ShaderBundle\Scripts\CwShaderBundle.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\MotorActivityContentDTI.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\SimpleJSON.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX_Demo_RotateCamera.cs" />
+    <Compile Include="Assets\Components\AppManager\AppManagerPainting.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwToggleParticles.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwSpawner.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\DemoObjectAnimation.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\GoogleTranslation_Queries.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\GoogleLanguages.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_MeshRenderer.cs" />
+    <Compile Include="Assets\Components\Data\Models\Score.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_SpriteRenderer.cs" />
+    <Compile Include="Assets\Components\Localization\Scripts\LocalizationAudioBehaviour.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintingInfoView.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\SprayGunControllerVariable.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Networking\ConnectionDebugText.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwPaintMultiplayer.cs" />
+    <Compile Include="Assets\UI\Scripts\UIFeedback\Feedback_LerpToPosition.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_SVGImporter_Image.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Assets.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_Prefab.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableState.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwChannel.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\LoginDTI.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifier.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyRadiusRandom.cs" />
+    <Compile Include="Assets\Scripts\HandView.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPointerPen.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwRotate.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMAOMCore.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\GameViewDecoder.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModel.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\StreamRequestDTI.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\CoroutineManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwGroupData.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_Translation.cs" />
+    <Compile Include="Assets\Components\AppManager\AppManager.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Schemes\MotorComponents.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwDepthTextureMode.cs" />
+    <Compile Include="Assets\Scripts\RotationWithInput.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\StatorDTI.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityUI_Text.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwSerialization.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwStateManager.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LocalizationLoadFromFileManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableObjects_Config.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX2_Demo.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\ToggleLanguage.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwChannelCounterFill.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintingPartsController.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\ColliderDirectional.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwGroup.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\PaintingActivityScoreUpdateDTI.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Parafusadeira.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Events\Listeners\MotorConfigGameEventListener.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\Example_ChangeLanguage.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\GyroController.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\EvaluationRevisionDTI.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_SVGImporter_Renderer.cs" />
+    <Compile Include="Assets\Scripts\MyExtensions.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\TermData.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_2DToolKit_Label.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMServer.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Required\Scripts\CwHelper.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwLineConnector.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_TextMeshPro_UGUI.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwContext.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMJPEGCore.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwCommandSphere.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Extras\Scripts\CwChild.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Variables\MotorConfigVariable.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwCommandDecal.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwDemo.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyRadiusPressure.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\AudioDecoder.cs" />
+    <Compile Include="Assets\FMETP_STREAM\Common\Scripts\Tools\FMSerializableDictionary.cs" />
+    <Compile Include="Assets\Scripts\ConfigMontagem.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMNetworkCore.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwButtonClearAll.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityUI_Image.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\HelperCarcaca.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCommandFill.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Networking\NetworkDiscovery.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\ILocalizeTarget.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwDilate.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Variables\PaintResultsVariable.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Scripts\CFX_InspectorHelp.cs" />
+    <Compile Include="Assets\UI\Scripts\UI_ActivitySelectorItem.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Misc.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwRotate.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\RegisterBundlesManager.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwMeshAnalysis.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\WebSocket\FMWebSocketPlatformWebGL.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_NGUI_Label.cs" />
+    <Compile Include="Assets\Scripts\Tools\ButtonDecorator.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_RTL.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Localize.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintGunController.cs" />
+    <Compile Include="Assets\Scripts\Tools\MyContextMenus.cs" />
+    <Compile Include="Assets\HandTracking\Scripts\InfoPanel.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Import_CSV.cs" />
+    <Compile Include="Assets\Scripts\CenterParent.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwChangeCounterFill.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\ILocalizeTargetDesc.cs" />
+    <Compile Include="Assets\UI\Scripts\UIFeedback\UIFeedback_JuiceScale.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Configurables\SpecializationManager.cs" />
+    <Compile Include="Assets\Scripts\ObjectManipulation.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Interactable_GameEvent.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\Demo\FMNetwork_Demo.cs" />
+    <Compile Include="Assets\Components\Localization\Scripts\LocalizationManager.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMYUVCore.cs" />
+    <Compile Include="Assets\Scripts\MirrorChildPositions.cs" />
+    <Compile Include="Assets\Scripts\HandTracker.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwPaintableMeshAtlas.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\SetLanguageDropdown.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\FMPCStreamEncoder.cs" />
+    <Compile Include="Assets\Scripts\FPS_Counter.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyTexturePressure.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyAngleRandom.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\TranslationJob_GET.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Extras\Scripts\CwInputManager.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_SystemLanguage.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IHitPoint.cs" />
+    <Compile Include="Assets\Components\Localization\Scripts\LocalizationController.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Interfaces\IConnectionManager.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\PaintingDataManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IClone.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\WebSocket\FMWebSocketCore.cs" />
+    <Compile Include="Assets\FMETP_STREAM\Common\Scripts\Tools\FMCoreToolsSafe.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager_Language.cs" />
+    <Compile Include="Assets\Components\Localization\Scripts\LocalizationBehaviour.cs" />
+    <Compile Include="Assets\UI\Scripts\UI_ActivitySelector.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\NGUI_LanguagePopup.cs" />
+    <Compile Include="Assets\Scripts\RemoteParameterReceiver.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Workstation.cs" />
+    <Compile Include="Assets\Scripts\ResizeObj.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Terms.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPreset.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwRemap.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\LargeFileEncoder.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\Interactive\WorldSpaceButton\WorldToScreenSpace.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\MesaMontagem.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Interfaces\IDraggable.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwChannelCounter.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwDestroyAfterTime.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\TranslationJob_WEB.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Extras\Scripts\CwSeedAttribute.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwDemoButtonBuilder.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\TranslationJob.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Export_CSV.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifyOpacityPressure.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwPaintableMeshTexture.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwGraduallyFade.cs" />
+    <Compile Include="Assets\Components\AppManager\ActivityManagerMotor.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMDesktop\FMDesktopCorePlatformWindows.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwColorCounterText.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\TextureEncoder.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwCameraLook.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHitNearby.cs" />
+    <Compile Include="Assets\Scripts\InputRotation.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwColorCounterEvent.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\Linkable.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHitCache.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwMeshModel.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwActionOnEnable.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableObjects.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMNetworkTransformView.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Targets\LocalizeTarget_UnityStandard_AudioSource.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMAOMCorePlatformApple.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Events\Responses\MotorConfigUnityEvent.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IHitLine.cs" />
+    <Compile Include="Assets\Scripts\BillboardBehaviour.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\MotorConfig.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCommand.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwMeshCache.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMVPXCore.cs" />
+    <Compile Include="Assets\Scripts\RemoteLauncher.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwTapThrow.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHit.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHitPointers.cs" />
+    <Compile Include="Assets\_PINTURA\Heatmaps\HeatmapManager.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\Interactive\ZoomManager.cs" />
+    <Compile Include="Assets\FMETP_STREAM\Common\Scripts\Events\UnityEventClass.cs" />
+    <Compile Include="Assets\Scripts\SO_Singleton.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\ReceivedDTI.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwMaterialCloner.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Import_Google.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwModifierList.cs" />
+    <Compile Include="Assets\Scripts\HierarchyColor.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwColorCounter.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMOPUSCorePlatformCommon.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwButtonUndoAll.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\MontagemDataManager.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\WebSocket\FMWebSocketView.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Scripts\CFX_LightIntensityFade.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableManager.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Export_Google.cs" />
+    <Compile Include="Assets\Components\Keyboard\KeyboardOutput.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\LocalizedString.cs" />
+    <Compile Include="Assets\Scripts\GenericAudioPlayer.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMDesktop\FMDesktopManager.cs" />
+    <Compile Include="Assets\UI\Scripts\UI_TextToProjectVersion.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwBlit.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwClone.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPointerMouse.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitCollisions.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\MotorActivityScoreUpdateDTI.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX_Demo_New.cs" />
+    <Compile Include="Assets\UI\Scripts\UI_ScaleEase.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\GlobalParametersExample.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwPaintDebug.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\EnergySaving\EnergySavingManager.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwChangeCounterEvent.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\FillCameraBackground.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMVPXCorePlatformAndroidMC.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\HindiFixer.cs" />
+    <Compile Include="Assets\I2\Localization\Examples\Common\Scripts\Example_LocalizedString.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\WebSocket\FMWebSocketPlatformStandalone.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintableObjects_Scene.cs" />
+    <Compile Include="Assets\Scripts\Tools\SimulateClick.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwSpiral.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Scripts\CFX_AutodestructWhenNoChildren.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPointer.cs" />
+    <Compile Include="Assets\Scripts\ObjectInteraction.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwProceduralSetup.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Examples\Scripts\CwCameraMove.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\Interactive\PointerEvents.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\ParafusoHolder.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitParticles.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwVrManager.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwTranslate.cs" />
+    <Compile Include="Assets\Components\Data\Models\DataType.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\SprayGun.cs" />
+    <Compile Include="Assets\_PINTURA\OFFLINE_BUILD\OfflineActivitySelector_Painting.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Manager\LocalizationManager.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Utils\I2Utils.cs" />
+    <Compile Include="Assets\Scripts\GameManager.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\ActivityScoreUpdateDTI.cs" />
+    <Compile Include="Assets\UI\Scripts\UI_TextTyping.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwPaintSphere.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\IHitCoord.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\EvaluationStatusDTI.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Required\Scripts\CwGuide.cs" />
+    <Compile Include="Assets\Scripts\CustomMaterialLocalizer.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHashedTexture.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\Interactive\TouchVisualization.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Features\TargetProjectionMatrix.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwColor.cs" />
+    <Compile Include="Assets\CW\PaintCore\Extras\Scripts\CwChannelCounterEvent.cs" />
+    <Compile Include="Assets\Components\AppManager\AppManagerMotor.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Networking\NetworkAction\NetworkActions_Debug.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwPaintDecal.cs" />
+    <Compile Include="Assets\UI\Scripts\UIFeedback\UIFeedback_LerpToPosition.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\StatorActivityContentDTI.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCoordCopier.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwRenderDepth.cs" />
+    <Compile Include="Assets\Scripts\UIUtility_JuiceScale.cs" />
+    <Compile Include="Assets\Scripts\Tools\ScreenshotCapture.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Scripts\CFX_AutoDestructShuriken.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMJPEGCorePlatformApple.cs" />
+    <Compile Include="Assets\_MONTAGEM\Scripts\SO_FormaConstrutiva.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMAOMCorePlatformCommon.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwPaintReplaceChannels.cs" />
+    <Compile Include="Assets\GameEvents\Custom\Events\Listeners\PaintResultsGameEventListener.cs" />
+    <Compile Include="Assets\Components\Data\Models\DTI\DTI.cs" />
+    <Compile Include="Assets\Scripts\CenterPivot.cs" />
+    <Compile Include="Assets\Scripts\Tools\AnimatorNodeOverlay.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMCore\Scripts\Mapper\TouchEncoder.cs" />
+    <Compile Include="Assets\CW\Shared\Common\Required\Scripts\CwInput.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwInputAxis.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\Google\GoogleTranslation_Post.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwHashedModel.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwPaintFromCode.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwHitScreen.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMDesktop\FMDesktopCorePlatformLinux.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwMeshFixer.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwCommandSerialization.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwCommandReplaceChannels.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Required\Scripts\CwPaintableMesh.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMZip\Scripts\FMZipCore.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaModule\FMAOMCorePlatformWindows.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMWebSocket\Scripts\Debug\FMWebSocketView_debug.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LocalizationReader.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMDesktop\FMDesktopCorePlatformApple.cs" />
+    <Compile Include="Assets\CW\PaintCore\Required\Scripts\CwReadColor.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Scripts\CFX2_AutoRotate.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX_Demo_Translate.cs" />
+    <Compile Include="Assets\FMETP_STREAM\FMNetwork\Scripts\FMNetworkManager.cs" />
+    <Compile Include="Assets\_PINTURA\Scripts\SprayGunData.cs" />
+    <Compile Include="Assets\I2\Localization\Scripts\LanguageSource\LanguageSourceData_Languages.cs" />
+    <Compile Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX_AutoStopLoopedEffect.cs" />
+    <Compile Include="Assets\CW\PaintIn3D\Examples\Scripts\CwDragPitchYaw.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwNormal.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMChromaKey.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Shaders\ShapeOutline.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR Particle Glow.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX (legacy)\Shaders\CFX2 Particle Alpha Blend Add.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\multiTiles4x4.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR Particle Ubershader.shader" />
+    <None Include="Assets\I2\Fonts\Noto_Sans_SC\OFL.txt" />
+    <None Include="Assets\JMO Assets\Cartoon FX (legacy)\Shaders\CFXM_MobileParticleAB_Alpha8.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR_SETTINGS.cginc" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwBlendModes.cginc" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\CircleShader.shader" />
+    <None Include="Assets\I2\Fonts\Noto_Sans_Tamil\README.txt" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwReplace.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX (legacy)\CartoonFX2 Readme.txt" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Solid.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwWhite.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMConvertRGBComposition.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMPCStream\FMPCStreamDecoder.shader" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\CwDilate.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR.cginc" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMUnlitDoubleSideCutoutShadow.shader" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Unlit Solid.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwShared.cginc" />
+    <None Include="Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaCore.dll" />
+    <None Include="Assets\FMETP_STREAM\FMZip\Plugins\Windows\libfmzip.dll" />
+    <None Include="Assets\JMO Assets\Cartoon FX Easy Editor\CartoonFX Easy Editor Readme.txt" />
+    <None Include="Assets\CW\Shared\Common\Examples\Shaders\RimOpaque.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\LICENSE.txt" />
+    <None Include="Assets\CW\Shared\Common\Required\Shaders\ShapeOutline.shader" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\Resources\CwDecal.cginc" />
+    <None Include="Assets\CW\Shared\Common\Examples\Shaders\Skybox.shader" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Overlay.shader" />
+    <None Include="Assets\CW\READ ME.txt" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\Resources\CwSphere.cginc" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwOverlap.cginc" />
+    <None Include="Assets\CW\Third-Party Notices.txt" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwMasking.cginc" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\CwRemap.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwPremultiply.shader" />
+    <None Include="Assets\_PINTURA\Heatmaps\Heatmap.shader" />
+    <None Include="Assets\CW\Shared\Common\Examples\Fonts\VarelaRound-Regular.txt" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMMediaYUV.cginc" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\Readme Cartoon FX Remaster 2.txt" />
+    <None Include="Assets\FMETP_STREAM\FMWebSocket\Plugins\WebsocketSharp\LICENSE.txt" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Plugins\FMTurboJpeg\Windows\x64\turbojpeg.dll" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMConvertYUV2RGB.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMConvertFromTexture2DArray.shader" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Unlit Splat.shader" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\CwOverlap.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMCubemapToEquirect.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Prefabs\Texts\_Make your own text effect.txt" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMConvertRGB2YUV.shader" />
+    <None Include="Assets\CW\PaintIn3D\Examples\Shaders\Shield.shader" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Unlit Overlay.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\multiTiles2x1.shader" />
+    <None Include="Assets\I2\Fonts\Noto_Sans_Tamil\OFL.txt" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMUnlitDoubleSideCutout.shader" />
+    <None Include="Assets\FMETP_STREAM\FMWebSocket\Plugins\WebsocketSharp\websocket-sharp.dll" />
+    <None Include="Assets\CW\PaintCore\Required\Shaders\RenderDepth.shader" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Splat.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMPCStream\FMPCStreamEncoder.shader" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMUnlitDoubleSide.shader" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\Resources\CwSphere.shader" />
+    <None Include="Assets\FMETP_STREAM\Common\Scripts\Tools\FMCoreToolsUnsafe.dll" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwFill.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX (legacy)\Shaders\CFX2 Particle Alpha Blend Tint.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwFill.cginc" />
+    <None Include="Assets\JMO Assets\Cartoon FX (legacy)\Shaders\CFXM_MobileParticleAdd_Alpha8.shader" />
+    <None Include="Assets\FMETP_STREAM\FMZip\Plugins\UWP\arm64-uwp\libfmzip.dll" />
+    <None Include="Assets\CW\Shared\Common\Examples\Shaders\RimAlpha.shader" />
+    <None Include="Assets\FMETP_STREAM\Third-Party Notices.txt" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Unlit Alpha.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR Particle Procedural Ring.shader" />
+    <None Include="Assets\CW\PaintIn3D\Required\Shaders\Resources\CwDecal.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwReplaceChannels.shader" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwBlit.shader" />
+    <None Include="Assets\_PINTURA\Heatmaps\Heatmap-Claude.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR_URP.cginc" />
+    <None Include="Assets\CW\PaintCore\Required\Resources\CwExtrusions.cginc" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\multiTiles4x1.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX (legacy)\Demo\Assets\CFX_Demo_WaterWiggle.shader" />
+    <None Include="Assets\FMETP_STREAM\FMMedia\Plugins\Windows\libfmmedia.dll" />
+    <None Include="Assets\FMETP_STREAM\FMMedia\Plugins\UWP\arm64-uwp\libfmmedia.dll" />
+    <None Include="Assets\FMETP_STREAM\FMCore\Resources\Shaders\FMDesktopMask.shader" />
+    <None Include="Assets\CW\PaintIn3D\Extras\Shaders\Alpha.shader" />
+    <None Include="Assets\JMO Assets\Cartoon FX Remaster\CFXR Assets\Shaders\CFXR Particle Distortion.shader" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.AIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ARModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ARModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.AndroidJNIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.AnimationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.AudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ClothModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ContentLoadModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ContentLoadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.CrashReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DSPGraphModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.DSPGraphModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.DirectorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.GameCenterModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GraphicsStateCollectionSerializerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.GraphicsStateCollectionSerializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HierarchyCoreModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.HierarchyCoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.HotReloadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.InputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputForUIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.InputForUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.LocalizationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MarshallingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.MarshallingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MultiplayerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.MultiplayerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.PerformanceReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PropertiesModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.PropertiesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ScreenCaptureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ShaderVariantAnalyticsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.ShaderVariantAnalyticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.SharedInternalsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.StreamingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubsystemsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.SubsystemsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TLSModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.TilemapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsCommonModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityCurlModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityCurlModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityTestProtocolModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.VRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.VehiclesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.WindModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEngine.XRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AccessibilityModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AdaptivePerformanceModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.AdaptivePerformanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.BuildProfileModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.BuildProfileModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreBusinessMetricsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.CoreBusinessMetricsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DeviceSimulatorModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.DeviceSimulatorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DiagnosticsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.DiagnosticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.EditorToolbarModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.EditorToolbarModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.EmbreeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.EmbreeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphViewModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.GraphViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphicsStateCollectionSerializerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.GraphicsStateCollectionSerializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GridAndSnapModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.GridAndSnapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GridModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.InAppPurchasingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.InAppPurchasingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.LevelPlayModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.LevelPlayModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.MultiplayerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.MultiplayerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.Physics2DModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PhysicsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PresetsUIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.PresetsUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PropertiesModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.PropertiesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.QuickSearchModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.QuickSearchModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SafeModeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SafeModeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneTemplateModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SceneTemplateModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneViewModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SceneViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.ShaderFoundryModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.ShaderFoundryModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SketchUpModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SketchUpModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpriteMaskModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpriteShapeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SubstanceModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TerrainModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreFontEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreTextEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextRenderingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TilemapModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.TilemapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TreeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.TreeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIAutomationModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.UIAutomationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIBuilderModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.UIBuilderModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsSamplesModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsSamplesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UmbraModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UnityConnectModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VFXModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VideoModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.XRModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\Managed\UnityEngine\UnityEditor.XRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Collections.LowLevel.ILSupport">
+      <HintPath>Library\PackageCache\com.unity.collections@56bff8827a7e\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="nunit.framework">
+      <HintPath>Library\PackageCache\com.unity.ext.nunit@031a54704bff\net40\unity-custom\nunit.framework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DemiLib">
+      <HintPath>Assets\Plugins\Demigiant\DemiLib\Core\DemiLib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="FMMediaCore">
+      <HintPath>Assets\FMETP_STREAM\FMMedia\Scripts\FMMediaCore.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>Assets\Plugins\Demigiant\DOTween\DOTween.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
+      <HintPath>Library\PackageCache\com.unity.visualscripting@6279e2b7c485\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTweenPro">
+      <HintPath>Assets\Plugins\Demigiant\DOTweenPro\DOTweenPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Assets\FMETP_STREAM\FMWebSocket\Plugins\WebsocketSharp\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="FMCoreToolsUnsafe">
+      <HintPath>Assets\FMETP_STREAM\Common\Scripts\Tools\FMCoreToolsUnsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@74deb55db2a0\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@d6f9955a5d5f\Mono.Cecil.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Android.Types">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Android.Gradle">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Gradle.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\ref\2.1.0\netstandard.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\Microsoft.Win32.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.AppContext">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.AppContext.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Buffers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.Concurrent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.NonGeneric">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.NonGeneric.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.Specialized.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.EventBasedAsync">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.EventBasedAsync.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.TypeConverter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Console.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.Common">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Data.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Contracts">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Contracts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Debug">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Debug.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.FileVersionInfo">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.FileVersionInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Process.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.StackTrace.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TextWriterTraceListener">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.TextWriterTraceListener.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tools">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Tools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.TraceSource.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tracing">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Tracing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Drawing.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Dynamic.Runtime">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Dynamic.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Calendars">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.Calendars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Compression.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.DriveInfo">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.DriveInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Watcher">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.Watcher.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.IsolatedStorage">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.IsolatedStorage.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.MemoryMappedFiles">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.MemoryMappedFiles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipes">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Pipes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.UnmanagedMemoryStream">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.UnmanagedMemoryStream.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Expressions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Expressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Parallel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Queryable">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Queryable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Memory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NameResolution">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.NameResolution.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NetworkInformation">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.NetworkInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Ping">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Ping.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Requests">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Requests.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Security">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Security.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Sockets">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Sockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebHeaderCollection">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebHeaderCollection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets.Client">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebSockets.Client.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebSockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Numerics.Vectors.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ObjectModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.DispatchProxy">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.DispatchProxy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.ILGeneration">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.ILGeneration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.Lightweight">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.Lightweight.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Reader">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.Reader.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.ResourceManager">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.ResourceManager.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Writer">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.Writer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.VisualC">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.CompilerServices.VisualC.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Handles">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Handles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.InteropServices.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Numerics">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Formatters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Json">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Claims">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Claims.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Csp">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Csp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Principal">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Principal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.SecureString">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.SecureString.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.Encoding.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.RegularExpressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Overlapped">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Overlapped.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Parallel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Thread.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.ThreadPool.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Timer">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Timer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ValueTuple">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ValueTuple.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.ReaderWriter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlDocument">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XmlDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlSerializer">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XmlSerializer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XPath.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XPath.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.WindowsRuntime">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="mscorlib">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\mscorlib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Drawing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.IO.Compression.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Net.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Runtime.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Web">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ServiceModel.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Transactions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Windows.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Serialization">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.0.59f2\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.BuildingBlocks.DepthAPI.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.BuildingBlocks.DepthAPI.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.WitAi">
+      <HintPath>Library\ScriptAssemblies\Meta.WitAi.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Voice.Hub.Runtime">
+      <HintPath>Library\ScriptAssemblies\Meta.Voice.Hub.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.MultiplayerBlocks.Fusion.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.MultiplayerBlocks.Fusion.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.CoreUtils">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.CoreUtils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.OVR">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.OVR.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="meta.xr.mrutilitykit.editor">
+      <HintPath>Library\ScriptAssemblies\meta.xr.mrutilitykit.editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Platform.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.Platform.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.MultiplayerBlocks.Shared.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.MultiplayerBlocks.Shared.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.UnityXR">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.UnityXR.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.WitAi.TTS.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.WitAi.TTS.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Id">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Id.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.BuildingBlocks">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.BuildingBlocks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="meta.xr.mrutilitykit">
+      <HintPath>Library\ScriptAssemblies\meta.xr.mrutilitykit.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ShaderGraph.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.PlasticSCM.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Center.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Center.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Notifications">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Notifications.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Wit.Dictation">
+      <HintPath>Library\ScriptAssemblies\Meta.Wit.Dictation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.VR.Scripts.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.VR.Scripts.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.GPUDriven.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.GPUDriven.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PPv2URPConverters">
+      <HintPath>Library\ScriptAssemblies\PPv2URPConverters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Telemetry">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Telemetry.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.UPST.Notifications">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.UPST.Notifications.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.OVR.Samples">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.OVR.Samples.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Voice.Opus">
+      <HintPath>Library\ScriptAssemblies\Meta.Voice.Opus.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.VoiceSDK.Mic.Other">
+      <HintPath>Library\ScriptAssemblies\Meta.VoiceSDK.Mic.Other.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.WitAi.Lib">
+      <HintPath>Library\ScriptAssemblies\Meta.WitAi.Lib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.TelemetryUI">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.TelemetryUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Config.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Config.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.ImmersiveDebugger.Interface">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.ImmersiveDebugger.Interface.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.VoiceSDK.Mic.WebGL">
+      <HintPath>Library\ScriptAssemblies\Meta.VoiceSDK.Mic.WebGL.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Collections.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Collections.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Shared.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Shared.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpatialTracking">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.SpatialTracking.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Updater">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Features.ConformanceAutomation">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Features.ConformanceAutomation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.PlayCompanion">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.PlayCompanion.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Tags">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Tags.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Telemetry.Runtime">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Telemetry.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Platform">
+      <HintPath>Library\ScriptAssemblies\Oculus.Platform.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.ToolingSupport">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.ToolingSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.VoiceSDK.Mic.Common">
+      <HintPath>Library\ScriptAssemblies\Meta.VoiceSDK.Mic.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.Management">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.Management.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Runtime.Composer">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Runtime.Composer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AssistantCoreSDKEditor">
+      <HintPath>Library\ScriptAssemblies\AssistantCoreSDKEditor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MetaXrSimulator.Editor">
+      <HintPath>Library\ScriptAssemblies\MetaXrSimulator.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.ImmersiveDebugger.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.ImmersiveDebugger.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AssistantVoiceCommandCommon">
+      <HintPath>Library\ScriptAssemblies\AssistantVoiceCommandCommon.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Guides.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Guides.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Sprite.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Sprite.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Voice.Hub.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.Voice.Hub.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Settings">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Settings.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Haptics.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.Haptics.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Wit.Composer.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.Wit.Composer.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.OVR.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.OVR.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Audio.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Audio.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.ImmersiveDebugger">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.ImmersiveDebugger.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.InterfaceSupport">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.InterfaceSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.CoreUtils.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.CoreUtils.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpatialTracking">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.SpatialTracking.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.MultiplayerBlocks.Shared">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.MultiplayerBlocks.Shared.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Wit.Dictation.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.Wit.Dictation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.2D.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.2D.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.BuildingBlocks.DepthAPI">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.BuildingBlocks.DepthAPI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem.ForUI">
+      <HintPath>Library\ScriptAssemblies\Unity.InputSystem.ForUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Searcher.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Searcher.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.EnvironmentDepth">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.EnvironmentDepth.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Rider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Features.OculusQuestSupport">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Features.OculusQuestSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.VR.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.VR.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Shaders">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.VR">
+      <HintPath>Library\ScriptAssemblies\Oculus.VR.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Features.RuntimeDebugger.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Features.RuntimeDebugger.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime.Shared">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.Shared.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.StatusMenu">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.StatusMenu.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Wit.Composer">
+      <HintPath>Library\ScriptAssemblies\Meta.Wit.Composer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Editor.Shared">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.Shared.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.WitAi.TTS">
+      <HintPath>Library\ScriptAssemblies\Meta.WitAi.TTS.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Guide.About">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Guide.About.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.WitAI.Lib.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.WitAI.Lib.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AssistantVoiceCommandCommon.Editor">
+      <HintPath>Library\ScriptAssemblies\AssistantVoiceCommandCommon.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Callbacks">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Callbacks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Haptics">
+      <HintPath>Library\ScriptAssemblies\Oculus.Haptics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.XR.LegacyInputHelpers">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.XR.LegacyInputHelpers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Net.endel.nativewebsocket">
+      <HintPath>Library\ScriptAssemblies\Meta.Net.endel.nativewebsocket.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>Library\ScriptAssemblies\Unity.Collections.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.EnvironmentDepth.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.EnvironmentDepth.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Rendering.LightTransport.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Rendering.LightTransport.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.Management.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.Management.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XR.LegacyInputHelpers">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.XR.LegacyInputHelpers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Voice.VSDKHub.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.Voice.VSDKHub.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.Samples">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.Samples.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Editor">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Features.OculusQuestSupport.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Features.OculusQuestSupport.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.Samples.Editor">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.Samples.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.MultiplayerBlocks.NGO.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.MultiplayerBlocks.NGO.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Center.Common">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Center.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.BuildingBlocks.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.BuildingBlocks.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Features.MetaQuestSupport.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Features.MetaQuestSupport.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="NewAssembly">
+      <HintPath>Library\ScriptAssemblies\NewAssembly.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Dictation.Runtime">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Dictation.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.Reflection">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.Reflection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Editor.UserInterface">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Editor.UserInterface.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Editor.Composer">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Editor.Composer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.WitAi.Editor">
+      <HintPath>Library\ScriptAssemblies\Meta.WitAi.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.XR.OpenXR.Features.MetaQuestSupport">
+      <HintPath>Library\ScriptAssemblies\Unity.XR.OpenXR.Features.MetaQuestSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Runtime">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Burst.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Burst.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>Library\ScriptAssemblies\Unity.Burst.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualStudio.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualStudio.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Audio">
+      <HintPath>Library\ScriptAssemblies\Meta.XR.Audio.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Oculus.Interaction.Editor.UnityXR">
+      <HintPath>Library\ScriptAssemblies\Oculus.Interaction.Editor.UnityXR.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AssistantCoreSDKRuntime">
+      <HintPath>Library\ScriptAssemblies\AssistantCoreSDKRuntime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Meta.Voice.NLayer">
+      <HintPath>Library\ScriptAssemblies\Meta.Voice.NLayer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VoiceSDK.Dictation.Editor">
+      <HintPath>Library\ScriptAssemblies\VoiceSDK.Dictation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Rendering.LightTransport.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.Rendering.LightTransport.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>Library\ScriptAssemblies\Unity.InputSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Assembly-CSharp-firstpass.csproj">
+      <Project>{9005FEC0-5CEA-D5C6-A451-70DC9B0B91EE}</Project>
+      <Name>Assembly-CSharp-firstpass</Name>
+    </ProjectReference>
+    <ProjectReference Include="CFXREditor.csproj">
+      <Project>{6A79204C-8788-344B-1559-52FF231A3FFD}</Project>
+      <Name>CFXREditor</Name>
+    </ProjectReference>
+    <ProjectReference Include="Attributes.csproj">
+      <Project>{38B0EB06-7A93-7AF1-A960-CAA403A87F18}</Project>
+      <Name>Attributes</Name>
+    </ProjectReference>
+    <ProjectReference Include="KinoBloom.Runtime.csproj">
+      <Project>{4B2B092E-7517-E8B3-53EA-AEA5CB0888B7}</Project>
+      <Name>KinoBloom.Runtime</Name>
+    </ProjectReference>
+    <ProjectReference Include="CFXRDemo.csproj">
+      <Project>{E6476C73-F828-9C07-D0B8-E23BA3C2EACA}</Project>
+      <Name>CFXRDemo</Name>
+    </ProjectReference>
+    <ProjectReference Include="ScriptableObject-Architecture.csproj">
+      <Project>{9D5508CC-1F58-DED7-7013-936996D1F964}</Project>
+      <Name>ScriptableObject-Architecture</Name>
+    </ProjectReference>
+    <ProjectReference Include="CFXRRuntime.csproj">
+      <Project>{D166ED6A-3DC6-E2AC-5592-C83DA7EC621D}</Project>
+      <Name>CFXRRuntime</Name>
+    </ProjectReference>
+    <ProjectReference Include="VTabs.csproj">
+      <Project>{E7C28EBC-AC82-A698-7D4D-9C9DCEC75FE9}</Project>
+      <Name>VTabs</Name>
+    </ProjectReference>
+    <ProjectReference Include="ToonyColorsPro.Demo.Editor.csproj">
+      <Project>{85462659-DE04-73C9-5D71-74A54CEA7AD0}</Project>
+      <Name>ToonyColorsPro.Demo.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="ScriptableObject-Architecture.Editor.csproj">
+      <Project>{AFE1B6C4-6C5C-88EF-77EC-9FD767FFD2CD}</Project>
+      <Name>ScriptableObject-Architecture.Editor</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

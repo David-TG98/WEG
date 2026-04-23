@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a1ae0736c871ee408f12ea639bac333, type: 3}
+  m_Name: Activity_Projeto13
+  m_EditorClassIdentifier: 
+  id: 13
+  projectIcon: {fileID: 21300000, guid: 1e07be899eb0c7346815ed8e82017dc5, type: 3}
+  blueprints:
+  - {fileID: 21300000, guid: db01cd0e31314c94696362f1564a1496, type: 3}
+  - {fileID: 21300000, guid: 9ced19ac3d9ca5a46b8bb863c9aa32c5, type: 3}
+  - {fileID: 21300000, guid: ab78647b0d96efc4795e75366ccad352, type: 3}
+  - {fileID: 21300000, guid: e68e79dd22cb107498c577365af4ec53, type: 3}
+  - {fileID: 21300000, guid: b8f52f022e5b63d4ea99e0442ebe0376, type: 3}
+  cableConnections:
+  - inCode: BARRA:R
+    outCode: Q21:1
+  - inCode: BARRA:S
+    outCode: Q21:3
+  - inCode: BARRA:R
+    outCode: Q31:1
+  - inCode: BARRA:S
+    outCode: Q31:3
+  - inCode: BARRA:T
+    outCode: Q31:5
+  - inCode: BARRA:R
+    outCode: Q34:1
+  - inCode: BARRA:S
+    outCode: Q34:3
+  - inCode: BARRA:T
+    outCode: Q34:5
+  - inCode: Q21:2
+    outCode: T1:5
+  - inCode: Q21:4
+    outCode: Q21:5
+  - inCode: Q21:6
+    outCode: T1:1
+  - inCode: T1:2
+    outCode: T1:3
+  - inCode: Q31:2
+    outCode: TP1:H1
+  - inCode: Q31:4
+    outCode: TP2:H1
+  - inCode: Q31:6
+    outCode: TP3:H1
+  - inCode: TP1:H2
+    outCode: TP2:H2
+  - inCode: TP2:H2
+    outCode: TP3:H2
+  - inCode: TP3:H2
+    outCode: BARRA:PE
+  - inCode: TP1:X1
+    outCode: Q32:1
+  - inCode: Q32:2
+    outCode: X1:4
+  - inCode: TP2:X1
+    outCode: Q32:3
+  - inCode: Q32:4
+    outCode: X1:3
+  - inCode: TP3:X1
+    outCode: Q32:5
+  - inCode: Q32:6
+    outCode: X1:2
+  - inCode: TP1:X2
+    outCode: TP2:X2
+  - inCode: TP2:X2
+    outCode: TP3:X2
+  - inCode: TP3:X2
+    outCode: X1:1
+  - inCode: TP3:X2
+    outCode: BARRA:PE
+  - inCode: Q34:2
+    outCode: SS1:1
+  - inCode: Q34:4
+    outCode: SS2:1
+  - inCode: Q34:6
+    outCode: SS3:1
+  - inCode: SS1:2
+    outCode: BARRA:PE
+  - inCode: SS2:2
+    outCode: BARRA:PE
+  - inCode: SS3:2
+    outCode: BARRA:PE
+  - inCode: T1:12
+    outCode: Q22:1
+  - inCode: Q22:2
+    outCode: X1:6
+  - inCode: T1:11
+    outCode: T1:9
+  - inCode: T1:8
+    outCode: X1:5
+  - inCode: T1:8
+    outCode: BARRA:PE
+  - inCode: X1:7
+    outCode: Q24:1
+  - inCode: Q24:2
+    outCode: Q0:U1
+  - inCode: Q24:1
+    outCode: S1:13
+  - inCode: S1:14
+    outCode: S0:11
+  - inCode: S0:12
+    outCode: Q0:31
+  - inCode: S1:13
+    outCode: S2:13
+  - inCode: S2:14
+    outCode: Q0:33
+  - inCode: S2:13
+    outCode: Q0:13
+  - inCode: Q0:14
+    outCode: H1:X1
+  - inCode: Q0:13
+    outCode: Q0:11
+  - inCode: Q0:12
+    outCode: H2:X1
+  - inCode: Q0:11
+    outCode: Q0:83
+  - inCode: Q0:84
+    outCode: H3:X1
+  - inCode: X1:8
+    outCode: H3:X2
+  - inCode: H3:X2
+    outCode: H2:X2
+  - inCode: H2:X2
+    outCode: H1:X2
+  - inCode: H1:X2
+    outCode: Q0:34
+  - inCode: Q0:34
+    outCode: Q0:32
+  - inCode: Q0:32
+    outCode: Q0:U2
+  connectionsCSV: {fileID: 4900000, guid: a65578f96a4e54a46b042982897652d6, type: 3}

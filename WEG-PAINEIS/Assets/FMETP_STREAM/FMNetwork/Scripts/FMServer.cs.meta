@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f9364150ba38f41598ca0e28f2c9faff
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMNetwork/Scripts/FMServer.cs
+  uploadId: 829810

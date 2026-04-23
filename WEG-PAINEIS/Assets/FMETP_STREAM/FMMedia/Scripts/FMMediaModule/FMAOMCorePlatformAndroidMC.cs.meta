@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5b0d80d0fbc4f40c7b4112817b24d9b4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMMedia/Scripts/FMMediaModule/FMAOMCorePlatformAndroidMC.cs
+  uploadId: 829810

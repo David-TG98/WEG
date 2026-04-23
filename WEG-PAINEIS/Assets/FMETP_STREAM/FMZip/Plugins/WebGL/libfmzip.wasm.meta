@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2a4fcf954f7634d8985ad0aa826b3097
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMZip/Plugins/WebGL/libfmzip.wasm
+  uploadId: 829810

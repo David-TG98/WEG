@@ -1,0 +1,753 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f0b0c553be8edd4682e9180fdd13e37, type: 3}
+  m_Name: I2Languages
+  m_EditorClassIdentifier: 
+  mSource:
+    UserAgreesToHaveItOnTheScene: 0
+    UserAgreesToHaveItInsideThePluginsFolder: 0
+    GoogleLiveSyncIsUptoDate: 1
+    mTerms:
+    - Term: Activities
+      TermType: 0
+      Description: 
+      Languages:
+      - Atividades
+      - Activities
+      - Actividades
+      - "\u6D3B\u52A8"
+      - "\u0BC6\u0B9A\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Activity Group
+      TermType: 0
+      Description: 
+      Languages:
+      - Grupo de atividades
+      - Activity groups
+      - Grupos de actividad
+      - "\u6D3B\u52A8\u7EC4"
+      - "\u0BC6\u0B9A\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BCD\u0B9F\u0BC1\u0B95\u0BCD
+        \u0B95\u0BC1\u0BB4\u0BC1\u0B95\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: "Aguardando in\xEDcio da atividade"
+      TermType: 0
+      Description: 
+      Languages:
+      - Aguardando inicio da atividade
+      - Waiting for activity to start
+      - Esperando el inicio de la actividad
+      - "\u7B49\u5F85\u6D3B\u52A8\u5F00\u59CB"
+      - "\u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1 \u0BA4\u0BCA\u0B9F\u0B99\u0BCD\u0B95\u0BC1\u0BB5\u0BA4\u0BC8\u0B95\u0BCD
+        \u0B95\u0BBE\u0BA4\u0BCD\u0BA4\u0BBF\u0BB0\u0BC1\u0B95\u0BCD\u0B95\u0BBF\u0BB1\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Available Activities
+      TermType: 0
+      Description: 
+      Languages:
+      - "Atividades dispon\xEDveis"
+      - Available activities
+      - Actividades disponibles
+      - "\u53EF\u7528\u6D3B\u52A8"
+      - "\u0B95\u0BBF\u0B9F\u0BC8\u0B95\u0BCD\u0B95\u0BC1\u0BAE\u0BCD \u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Available Students
+      TermType: 0
+      Description: 
+      Languages:
+      - "Estudantes dispon\xEDveis"
+      - Available students
+      - Estudiantes disponibles
+      - "\u53EF\u7528\u7684\u5B66\u751F"
+      - "\u0B95\u0BBF\u0B9F\u0BC8\u0B95\u0BCD\u0B95\u0BC1\u0BAE\u0BCD \u0BAE\u0BBE\u0BA3\u0BB5\u0BB0\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Cables
+      TermType: 0
+      Description: 
+      Languages:
+      - Cabos
+      - Cables
+      - Cables
+      - "\u7535\u7F06"
+      - "\u0B95\u0BC7\u0BAA\u0BBF\u0BB3\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Cameras
+      TermType: 0
+      Description: 
+      Languages:
+      - Cameras
+      - Cameras
+      - "C\xE1maras"
+      - "\u76F8\u673A"
+      - "\u0BC7\u0B95\u0BAE\u0BB0\u0BBE\u0B95\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Cancel
+      TermType: 0
+      Description: 
+      Languages:
+      - Cancelar
+      - Cancel
+      - Cancelar
+      - "\u53D6\u6D88"
+      - "\u0BB0\u0BA4\u0BCD\u0BA4\u0BC1 \u0B9A\u0BC6\u0BAF\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Classroom
+      TermType: 0
+      Description: 
+      Languages:
+      - Sala de aula
+      - Classroom
+      - Sala de clase
+      - "\u8BFE\u5802"
+      - "\u0BB5\u0B95\u0BC1\u0BAA\u0BCD\u0BAA\u0BB1\u0BC8"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Components
+      TermType: 0
+      Description: 
+      Languages:
+      - Componentes
+      - Components
+      - Componentes
+      - "\u7EC4\u4EF6"
+      - "\u0B95\u0BC2\u0BB1\u0BC1\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Create Activity Group
+      TermType: 0
+      Description: 
+      Languages:
+      - Criar Grupo de Atividades
+      - Create Activity Groups
+      - Crear Grupo de Actividades
+      - "\u521B\u5EFA\u6D3B\u52A8\u7EC4"
+      - "\u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BCD\u0B9F\u0BC1\u0B95\u0BCD
+        \u0B95\u0BC1\u0BB4\u0BC1\u0BB5\u0BC8 \u0B89\u0BB0\u0BC1\u0BB5\u0BBE\u0B95\u0BCD\u0B95\u0BB5\u0BC1\u0BAE\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Current Activity
+      TermType: 0
+      Description: 
+      Languages:
+      - Atividade atual
+      - Current activity
+      - Actividad actual
+      - "\u5F53\u524D\u6D3B\u52A8"
+      - "\u0BA4\u0BB1\u0BCD\u0BAA\u0BCB\u0BA4\u0BC8\u0BAF \u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Difficulty
+      TermType: 0
+      Description: 
+      Languages:
+      - Dificuldade
+      - Difficulty
+      - Dificuldad
+      - "\u56F0\u96BE"
+      - "\u0B9A\u0BBF\u0BB0\u0BAE\u0BAE\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Do you want to delete?
+      TermType: 0
+      Description: 
+      Languages:
+      - Deseja deletar?
+      - Do you want to delete?
+      - "\xBFQuieres borrar?"
+      - "\u4F60\u60F3\u5220\u9664\u5417\uFF1F"
+      - "\u0BA8\u0BC0\u0B95\u0BCD\u0B95 \u0BB5\u0BC7\u0BA3\u0BCD\u0B9F\u0BC1\u0BAE\u0BBE?"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Edit Activity
+      TermType: 0
+      Description: 
+      Languages:
+      - Editar atividade
+      - Edit activity
+      - Editar actividad
+      - "\u7DE8\u8F2F\u6D3B\u52D5"
+      - "\u0BA4\u0BBF\u0BB0\u0BC1\u0BA4\u0BCD\u0BA4 \u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Edit Evaluation
+      TermType: 0
+      Description: 
+      Languages:
+      - "Edi\xE7\xE3o de avalia\xE7\xE3o"
+      - Evaluation edit
+      - "Edici\xF3n de prueba"
+      - "\u8BD5\u7528\u7248"
+      - "\u0B9A\u0BCB\u0BA4\u0BA9\u0BC8 \u0BAA\u0BA4\u0BBF\u0BAA\u0BCD\u0BAA\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Enter Activity Group Name
+      TermType: 0
+      Description: 
+      Languages:
+      - Insira o nome do grupo de atividades...
+      - Enter activity group name...
+      - Introduzca el nombre del grupo de actividades...
+      - "\u8F93\u5165\u6D3B\u52A8\u7EC4\u540D\u79F0..."
+      - "\u0BC6\u0B9A\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BCD\u0B9F\u0BC1\u0B95\u0BCD
+        \u0B95\u0BC1\u0BB4\u0BC1\u0BB5\u0BBF\u0BA9\u0BCD \u0BAA\u0BC6\u0BAF\u0BB0\u0BC8
+        \u0B89\u0BB3\u0BCD\u0BB3\u0BBF\u0B9F\u0BB5\u0BC1\u0BAE\u0BCD..."
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Enter Name
+      TermType: 0
+      Description: 
+      Languages:
+      - Insira o nome...
+      - Enter name...
+      - Ingrese nombre...
+      - "\u8F93\u5165\u540D\u5B57..."
+      - "\u0BC6\u0BAA\u0BAF\u0BB0\u0BC8 \u0B89\u0BB3\u0BCD\u0BB3\u0BBF\u0B9F\u0BC1\u0B95..."
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Enter Weg Id
+      TermType: 0
+      Description: 
+      Languages:
+      - Insira o Id WEG...
+      - Enter WEG Id...
+      - Ingrese el Id. WEG...
+      - "\u8F93\u5165 Weg ID..."
+      - "Weg Id \u0B90 \u0B89\u0BB3\u0BCD\u0BB3\u0BBF\u0B9F\u0BB5\u0BC1\u0BAE\u0BCD..."
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Exam
+      TermType: 0
+      Description: 
+      Languages:
+      - Exame
+      - Exam
+      - Examen
+      - "\u8003\u8BD5"
+      - "\u0BC7\u0BA4\u0BB0\u0BCD\u0BB5\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Exit
+      TermType: 0
+      Description: 
+      Languages:
+      - Sair
+      - Exit
+      - Salir
+      - "\u51FA\u53E3"
+      - "\u0BC6\u0BB5\u0BB3\u0BBF\u0BAF\u0BC7\u0BB1\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Finish
+      TermType: 0
+      Description: 
+      Languages:
+      - Finalizar
+      - Finish
+      - Finalizar
+      - "\u5B8C\u6210"
+      - "\u0BAE\u0BC1\u0B9F\u0BBF\u0B95\u0BCD\u0B95"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Font
+      TermType: 9
+      Description: 
+      Languages:
+      - Poppins-Regular SDF
+      - Poppins-Regular SDF
+      - Poppins-Regular SDF
+      - NotoSansSC-Medium SDF
+      - NotoSansTamil-Regular SDF
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Font Non Bold
+      TermType: 9
+      Description: 
+      Languages:
+      - Poppins-Medium SDF
+      - Poppins-Medium SDF
+      - Poppins-Medium SDF
+      - NotoSansSC-Regular SDF
+      - NotoSansTamil-Regular SDF
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: General
+      TermType: 0
+      Description: 
+      Languages:
+      - Geral
+      - General
+      - General
+      - "\u603B\u4F53"
+      - "\u0BAA\u0BC6\u0BBE\u0BA4\u0BC1\u0BB5\u0BBE\u0BA9\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Incorrect Cables
+      TermType: 0
+      Description: 
+      Languages:
+      - Cabos incorretos
+      - Incorrect Cables
+      - Cables incorrectos
+      - "\u9519\u8BEF\u7684\u7535\u7F06"
+      - "\u0BA4\u0BB5\u0BB1\u0BBE\u0BA9 \u0B95\u0BC7\u0BAA\u0BBF\u0BB3\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Incorrect Components
+      TermType: 0
+      Description: 
+      Languages:
+      - Componentes incorretos
+      - Incorrect Components
+      - Componentes incorrectos
+      - "\u9519\u8BEF\u7684\u7EC4\u4EF6"
+      - "\u0BA4\u0BB5\u0BB1\u0BBE\u0BA9 \u0B95\u0BC2\u0BB1\u0BC1\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Mode
+      TermType: 0
+      Description: 
+      Languages:
+      - Modo
+      - Mode
+      - Modo
+      - "\u6A21\u5F0F"
+      - "\u0BAA\u0BAF\u0BA9\u0BCD\u0BAE\u0BC1\u0BB1\u0BC8"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Name
+      TermType: 0
+      Description: 
+      Languages:
+      - Nome
+      - Name
+      - Nombre
+      - "\u59D3\u540D"
+      - "\u0BC6\u0BAA\u0BAF\u0BB0\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: New Activity Group
+      TermType: 0
+      Description: 
+      Languages:
+      - Novo Grupo
+      - New Group
+      - Nuevo Grupo
+      - "\u65B0\u6D3B\u52A8\u7EC4"
+      - "\u0BAA\u0BC1\u0BA4\u0BBF\u0BAF \u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BCD\u0B9F\u0BC1\u0B95\u0BCD
+        \u0B95\u0BC1\u0BB4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: New Classroom
+      TermType: 0
+      Description: 
+      Languages:
+      - Nova sala de aula
+      - New classroom
+      - Nueva sala de clase
+      - "\u65B0\u6559\u5BA4"
+      - "\u0BAA\u0BC1\u0BA4\u0BBF\u0BAF \u0BB5\u0B95\u0BC1\u0BAA\u0BCD\u0BAA\u0BB1\u0BC8"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: New Student
+      TermType: 0
+      Description: 
+      Languages:
+      - Novo estudante
+      - New student
+      - Nuevo estudiante
+      - "\u65B0\u751F"
+      - "\u0BAA\u0BC1\u0BA4\u0BBF\u0BAF \u0BAE\u0BBE\u0BA3\u0BB5\u0BB0\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: New evaluation
+      TermType: 0
+      Description: 
+      Languages:
+      - "Nova avalia\xE7\xE3o"
+      - New evaluation
+      - "Nueva evaluaci\xF3n"
+      - "\u65B0\u8BC4\u4EF7"
+      - "\u0BAA\u0BC1\u0BA4\u0BBF\u0BAF \u0BAE\u0BA4\u0BBF\u0BAA\u0BCD\u0BAA\u0BC0\u0B9F\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Next
+      TermType: 0
+      Description: 
+      Languages:
+      - "Pr\xF3ximo"
+      - Next
+      - Siguiente
+      - "\u4E0B\u4E00\u4E2A"
+      - "\u0B85\u0B9F\u0BC1\u0BA4\u0BCD\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Object In Use
+      TermType: 0
+      Description: 
+      Languages:
+      - "Objeto j\xE1 est\xE1 em uso, n\xE3o \xE9 poss\xEDvel deletar!"
+      - Object is already in use, cannot be deleted!
+      - "\xA1El objeto ya est\xE1 en uso, no se puede eliminar!"
+      - "\u5BF9\u8C61\u5DF2\u88AB\u4F7F\u7528\uFF0C\u65E0\u6CD5\u5220\u9664!"
+      - "\u0BAA\u0BCA\u0BB0\u0BC1\u0BB3\u0BCD \u0B8F\u0BB1\u0BCD\u0B95\u0BA9\u0BB5\u0BC7
+        \u0BAA\u0BAF\u0BA9\u0BCD\u0BAA\u0BBE\u0B9F\u0BCD\u0B9F\u0BBF\u0BB2\u0BCD
+        \u0B89\u0BB3\u0BCD\u0BB3\u0BA4\u0BC1, \u0BA8\u0BC0\u0B95\u0BCD\u0B95 \u0BAE\u0BC1\u0B9F\u0BBF\u0BAF\u0BBE\u0BA4\u0BC1!"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Object In Use Cannot Edit
+      TermType: 0
+      Description: 
+      Languages:
+      - "Objeto j\xE1 est\xE1 em uso, n\xE3o \xE9 poss\xEDvel editar!"
+      - Object in use, cannot be edited!
+      - "El objeto ya est\xE1 en uso, \xA1no se puede editar!"
+      - "\u5BF9\u8C61\u5DF2\u5728\u4F7F\u7528\u4E2D\uFF0C\u65E0\u6CD5\u7F16\u8F91!"
+      - "\u0BAA\u0BCA\u0BB0\u0BC1\u0BB3\u0BCD \u0B8F\u0BB1\u0BCD\u0B95\u0BA9\u0BB5\u0BC7
+        \u0BAA\u0BAF\u0BA9\u0BCD\u0BAA\u0BBE\u0B9F\u0BCD\u0B9F\u0BBF\u0BB2\u0BCD
+        \u0B89\u0BB3\u0BCD\u0BB3\u0BA4\u0BC1, \u0BA4\u0BBF\u0BB0\u0BC1\u0BA4\u0BCD\u0BA4
+        \u0BAE\u0BC1\u0B9F\u0BBF\u0BAF\u0BBE\u0BA4\u0BC1!"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Ok
+      TermType: 0
+      Description: 
+      Languages:
+      - Ok
+      - Ok
+      - Ok
+      - "\u597D\u7684"
+      - "\u0B9A\u0BB0\u0BBF"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Poppins-Bold SDF
+      TermType: 9
+      Description: 
+      Languages:
+      - Poppins-Regular SDF
+      - Poppins-Regular SDF
+      - Poppins-Regular SDF
+      - NotoSansSC-Medium SDF
+      - NotoSansTamil-Regular SDF
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Practice
+      TermType: 0
+      Description: 
+      Languages:
+      - "Pr\xE1tica"
+      - Practice
+      - "Pr\xE1ctica"
+      - "\u5B9E\u8DF5"
+      - "\u0BAA\u0BAF\u0BBF\u0BB1\u0BCD\u0B9A\u0BBF"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Project
+      TermType: 0
+      Description: 
+      Languages:
+      - Projeto
+      - Project
+      - Proyecto
+      - "\u9879\u76EE"
+      - "\u0BA4\u0BBF\u0B9F\u0BCD\u0B9F\u0BAE\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Projeto
+      TermType: 0
+      Description: 
+      Languages:
+      - Projeto
+      - Project
+      - Proyecto
+      - "\u9879\u76EE"
+      - "\u0BA4\u0BBF\u0B9F\u0BCD\u0B9F\u0BAE\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Resultados
+      TermType: 0
+      Description: 
+      Languages:
+      - Resultados
+      - Results
+      - Resultados
+      - "\u7ED3\u679C"
+      - "\u0BAE\u0BC1\u0B9F\u0BBF\u0BB5\u0BC1\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Score
+      TermType: 0
+      Description: 
+      Languages:
+      - "Pontua\xE7\xE3o"
+      - Score
+      - Puntaje
+      - "\u5206\u6570"
+      - "\u0BAE\u0BA4\u0BBF\u0BAA\u0BCD\u0BAA\u0BC6\u0BA3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Selected Activities
+      TermType: 0
+      Description: 
+      Languages:
+      - Atividades Selecionadas
+      - Selected Activities
+      - Actividades Disponibles
+      - "\u53EF\u7528\u6D3B\u52A8"
+      - "\u0B95\u0BBF\u0B9F\u0BC8\u0B95\u0BCD\u0B95\u0BC1\u0BAE\u0BCD \u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Selected Students
+      TermType: 0
+      Description: 
+      Languages:
+      - Estudantes selecionados
+      - Selected students
+      - Estudiantes seleccionados
+      - "\u9009\u5B9A\u7684\u5B66\u751F"
+      - "\u0BA4\u0BC7\u0BB0\u0BCD\u0BA8\u0BCD\u0BA4\u0BC6\u0B9F\u0BC1\u0B95\u0BCD\u0B95\u0BAA\u0BCD\u0BAA\u0B9F\u0BCD\u0B9F
+        \u0BAE\u0BBE\u0BA3\u0BB5\u0BB0\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Start
+      TermType: 0
+      Description: 
+      Languages:
+      - Iniciar
+      - Start
+      - Comenzar
+      - "\u5F00\u59CB"
+      - "\u0BA4\u0BCA\u0B9F\u0B99\u0BCD\u0B95\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Stop
+      TermType: 0
+      Description: 
+      Languages:
+      - Parar
+      - Stop
+      - Parar
+      - "\u505C\u6B62"
+      - "\u0BA8\u0BBF\u0BB1\u0BC1\u0BA4\u0BCD\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Student
+      TermType: 0
+      Description: 
+      Languages:
+      - Estudante
+      - Student
+      - Estudiante
+      - "\u5B66\u751F"
+      - "\u0BAE\u0BBE\u0BA3\u0BB5\u0BB0\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Students
+      TermType: 0
+      Description: 
+      Languages:
+      - Estudantes
+      - Students
+      - Estudiantes
+      - "\u5B66\u751F"
+      - "\u0BAE\u0BBE\u0BA3\u0BB5\u0BB0\u0BCD\u0B95\u0BB3\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Time spent
+      TermType: 0
+      Description: 
+      Languages:
+      - Tempo gasto
+      - Time spent
+      - Tiempo usado
+      - "\u6240\u82B1\u8D39\u7684\u65F6\u95F4"
+      - "\u0BC6\u0B9A\u0BB2\u0BB5\u0BBF\u0B9F\u0BCD\u0B9F \u0BA8\u0BC7\u0BB0\u0BAE\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: View
+      TermType: 0
+      Description: 
+      Languages:
+      - Ver
+      - View
+      - Ver
+      - "\u770B\u6CD5"
+      - "\u0B95\u0BBE\u0BA3\u0BCD\u0B95"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Weg Id
+      TermType: 0
+      Description: 
+      Languages:
+      - Id WEG
+      - WEG Id
+      - Id WEG
+      - "WEG \u7F16\u53F7"
+      - "WEG \u0B90\u0B9F\u0BBF"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: Enter
+      TermType: 0
+      Description: 
+      Languages:
+      - Enter
+      - Enter
+      - Enter
+      - "\u56DE\u8F66\u952E"
+      - Enter
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: activityFinished
+      TermType: 0
+      Description: 
+      Languages:
+      - Atividade finalizada
+      - Activity Finished
+      - Actividad finalizada
+      - "\u6D3B\u52A8\u5DF2\u5B8C\u6210"
+      - "\u0B9A\u0BC6\u0BAF\u0BB2\u0BCD\u0BAA\u0BBE\u0B9F\u0BC1 \u0BAE\u0BC1\u0B9F\u0BBF\u0BA8\u0BCD\u0BA4\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: connected
+      TermType: 0
+      Description: 
+      Languages:
+      - Conectado
+      - Connected
+      - Conectado
+      - "\u5DF2\u8FDE\u63A5"
+      - "\u0B87\u0BA3\u0BC8\u0B95\u0BCD\u0B95\u0BAA\u0BCD\u0BAA\u0B9F\u0BCD\u0B9F\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: typeYourRegistration
+      TermType: 0
+      Description: 
+      Languages:
+      - Digite seu ID
+      - Type your registration
+      - Escribe tu registro
+      - "\u8F93\u5165\u60A8\u7684\u6CE8\u518C\u4FE1\u606F"
+      - "\u0BAA\u0BA4\u0BBF\u0BB5\u0BC8 \u0BA4\u0B9F\u0BCD\u0B9F\u0B9A\u0BCD\u0B9A\u0BC1
+        \u0B9A\u0BC6\u0BAF\u0BCD\u0BAF\u0BB5\u0BC1\u0BAE\u0BCD"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: connecting
+      TermType: 0
+      Description: 
+      Languages:
+      - Conectando
+      - Connecting
+      - Conectando
+      - "\u6B63\u5728\u8FDE\u63A5"
+      - "\u0B87\u0BA3\u0BC8\u0B95\u0BCD\u0B95\u0BAA\u0BCD\u0BAA\u0B9F\u0BC1\u0B95\u0BBF\u0BB1\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: thankYou
+      TermType: 0
+      Description: 
+      Languages:
+      - Obrigado!
+      - Thank you
+      - Gracias
+      - "\u8C22\u8C22"
+      - "\u0BA8\u0BA9\u0BCD\u0BB1\u0BBF"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: activityInProgress
+      TermType: 0
+      Description: 
+      Languages:
+      - Atividade em progresso
+      - Activity in progress
+      - Actividad en progreso
+      - "\u6D3B\u52A8\u8FDB\u884C\u4E2D"
+      - "\u0B9A\u0BC6\u0BAF\u0BB2\u0BCD \u0BA8\u0B9F\u0BC8\u0BAA\u0BC6\u0BB1\u0BCD\u0BB1\u0BC1
+        \u0BB5\u0BB0\u0BC1\u0B95\u0BBF\u0BB1\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: sendingAnswer
+      TermType: 0
+      Description: 
+      Languages:
+      - Enviando resposta
+      - Sending answer
+      - Enviando respuesta
+      - "\u6B63\u5728\u53D1\u9001\u7B54\u6848"
+      - "\u0BAA\u0BA4\u0BBF\u0BB2\u0BCD \u0B85\u0BA9\u0BC1\u0BAA\u0BCD\u0BAA\u0BAA\u0BCD\u0BAA\u0B9F\u0BC1\u0B95\u0BBF\u0BB1\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    - Term: readyForNextActivity
+      TermType: 0
+      Description: 
+      Languages:
+      - "Pronto para a pr\xF3xima atividade"
+      - Ready for next activity
+      - Listo para la siguiente actividad
+      - "\u51C6\u5907\u8FDB\u884C\u4E0B\u4E00\u9879\u6D3B\u52A8"
+      - "\u0B85\u0B9F\u0BC1\u0BA4\u0BCD\u0BA4 \u0B9A\u0BC6\u0BAF\u0BB2\u0BC1\u0B95\u0BCD\u0B95\u0BC1
+        \u0BA4\u0BAF\u0BBE\u0BB0\u0BBE\u0B95 \u0B89\u0BB3\u0BCD\u0BB3\u0BA4\u0BC1"
+      Flags: 0000000000
+      Languages_Touch: []
+    CaseInsensitiveTerms: 0
+    OnMissingTranslation: 1
+    mTerm_AppName: 
+    mLanguages:
+    - Name: Portuguese (Brazil)
+      Code: pt-BR
+      Flags: 0
+    - Name: English
+      Code: en
+      Flags: 0
+    - Name: Spanish
+      Code: es
+      Flags: 0
+    - Name: Chinese
+      Code: zh
+      Flags: 0
+    - Name: Tamil
+      Code: ta
+      Flags: 0
+    IgnoreDeviceLanguage: 0
+    _AllowUnloadingLanguages: 0
+    Google_WebServiceURL: https://script.google.com/macros/s/AKfycbw-ZkFf3FXR64mzKrFeIZBc7hVZuCYPzJiKSiBMsGeRwYKTBES5ccdEyzKfDT8uPLTA/exec
+    Google_SpreadsheetKey: 1BuSyGbg7kjqtMdKfyU7cgi9YGfD_DNkXRDdSWTuE_Kg
+    Google_SpreadsheetName: I2Loc weg.montagem Localization
+    Google_LastUpdatedVersion: 1725555399843
+    Google_Password: C0mp@ss
+    GoogleUpdateFrequency: 1
+    GoogleInEditorCheckFrequency: 1
+    GoogleUpdateSynchronization: 0
+    GoogleUpdateDelay: 0
+    Assets:
+    - {fileID: 8300000, guid: 2082d8b09323cc14398499ab59c1d4f1, type: 3}
+    - {fileID: 8300000, guid: 547fc9fe7fb545f4eabb35a986b3b4a6, type: 3}
+    - {fileID: 8300000, guid: 31b0ee543e278df4eadc172f437a23cc, type: 3}
+    - {fileID: 8300000, guid: edbc32c7297de53409a30e691e62a57b, type: 3}
+    - {fileID: 8300000, guid: de175c6c4e060304687cd59f975e2ffd, type: 3}
+    - {fileID: 8300000, guid: 4986bec0aa4762140a0ff19626a32efd, type: 3}
+    - {fileID: 8300000, guid: b2d5a261aa5548f418c1a4ad7568e0e7, type: 3}
+    - {fileID: 2100000, guid: f48b1b0731307a645822216189d3d26f, type: 2}
+    - {fileID: 2100000, guid: 7b2132b9dddcd4a4ca35fcc80d38a67e, type: 2}
+    - {fileID: 2100000, guid: 2d15ab63a6c468e4ea58951f051b88df, type: 2}
+    - {fileID: 2100000, guid: 4652cd6183f73c64eb26c376da3761cd, type: 2}
+    - {fileID: 2100000, guid: 6d8edf38226bc284fa907ae7088753a7, type: 2}
+    - {fileID: 2100000, guid: 0a77d5d73fc883f4781fa7bbc951a0a4, type: 2}
+    Spreadsheet_LocalFileName: I2/l2Loc-wegVR.csv
+    Spreadsheet_LocalCSVSeparator: ','
+    Spreadsheet_LocalCSVEncoding: utf-8
+    Spreadsheet_SpecializationAsRows: 1

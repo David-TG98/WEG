@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ec39265d701b6848bfcba5091d150a4, type: 3}
+  m_Name: Panel_ScriptableObject
+  m_EditorClassIdentifier: 
+  _thumbnail: {fileID: 0}
+  _panelType: 1
+  _linesConfiguration:
+  - lineOrder: 0
+    parts:
+    - code: 59Q72
+      partType: 0
+    - code: 59Q71
+      partType: 0
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+  - lineOrder: 1
+    parts:
+    - code: 59Q70
+      partType: 0
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+  - lineOrder: 2
+    parts:
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+    - code: 
+      partType: 8
+  _rowQuantity: 7

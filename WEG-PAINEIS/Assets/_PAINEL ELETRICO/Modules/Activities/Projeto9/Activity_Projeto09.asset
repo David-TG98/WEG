@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a1ae0736c871ee408f12ea639bac333, type: 3}
+  m_Name: Activity_Projeto09
+  m_EditorClassIdentifier: 
+  id: 9
+  projectIcon: {fileID: 21300000, guid: 1e07be899eb0c7346815ed8e82017dc5, type: 3}
+  blueprints:
+  - {fileID: 21300000, guid: e8ccb5462b8240147a906bc760004c2f, type: 3}
+  - {fileID: 21300000, guid: 85e97e61ab78df247a37964628f56b79, type: 3}
+  - {fileID: 21300000, guid: 863da040b777865409d8b56cf84250b7, type: 3}
+  cableConnections:
+  - inCode: X1:R
+    outCode: Q1:1
+  - inCode: X1:S
+    outCode: Q1:3
+  - inCode: X1:T
+    outCode: Q1:5
+  - inCode: Q1:2
+    outCode: K1:1
+  - inCode: Q1:4
+    outCode: K1:3
+  - inCode: Q1:6
+    outCode: K1:5
+  - inCode: K1:2
+    outCode: FT1:L1
+  - inCode: K1:4
+    outCode: FT1:L2
+  - inCode: K1:6
+    outCode: FT1:L3
+  - inCode: FT1:T1
+    outCode: X2:U
+  - inCode: FT1:T2
+    outCode: X2:V
+  - inCode: FT1:T3
+    outCode: X2:W
+  - inCode: X10:1
+    outCode: Q21:1
+  - inCode: Q21:2
+    outCode: A1:A1
+  - inCode: A1:A1
+    outCode: A1:C1
+  - inCode: A1:O1
+    outCode: K1:A1
+  - inCode: A1:C1
+    outCode: K1:13
+  - inCode: K1:14
+    outCode: H1:X1
+  - inCode: K1:13
+    outCode: K1:21
+  - inCode: K1:22
+    outCode: H2:X1
+  - inCode: K1:21
+    outCode: A1:C3
+  - inCode: A1:O3
+    outCode: H3:X1
+  - inCode: X10:2
+    outCode: H3:X2
+  - inCode: H3:X2
+    outCode: H2:X2
+  - inCode: H2:X2
+    outCode: H1:X2
+  - inCode: H1:X2
+    outCode: K1:A2
+  - inCode: K1:A2
+    outCode: A1:A2
+  connectionsCSV: {fileID: 4900000, guid: 6ba6bb7124198fb48b2c14223008e31f, type: 3}

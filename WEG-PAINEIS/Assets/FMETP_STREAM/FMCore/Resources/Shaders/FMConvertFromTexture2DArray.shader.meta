@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 69c02b4338c6b4646892b7d672fa62ed
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Resources/Shaders/FMConvertFromTexture2DArray.shader
+  uploadId: 829810

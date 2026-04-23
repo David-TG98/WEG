@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c542cbe289503441aa8572a178ece3db
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/LICENSE.txt
+  uploadId: 829810

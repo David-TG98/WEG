@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 429a67694b1cf4f679249e6eea726834
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMWebSocket/Scripts/Editor/FMWebSocketBuildPostProcessor.cs
+  uploadId: 829810

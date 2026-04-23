@@ -1,0 +1,1 @@
+C:\Users\david.gasparin\Documents\wmpvr.main\WEG-MontagemDePaineis\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\6v421u3b\obj\arm64-v8a

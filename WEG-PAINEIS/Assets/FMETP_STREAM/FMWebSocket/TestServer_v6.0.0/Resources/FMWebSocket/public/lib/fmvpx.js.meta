@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3d257f85902bb4f708d3dc1df7d1c579
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMWebSocket/TestServer_v6.0.0/Resources/FMWebSocket/public/lib/fmvpx.js
+  uploadId: 829810

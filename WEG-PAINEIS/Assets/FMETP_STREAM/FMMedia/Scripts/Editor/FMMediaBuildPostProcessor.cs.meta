@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: df4038db8a28740bbb62b22a925781ae
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMMedia/Scripts/Editor/FMMediaBuildPostProcessor.cs
+  uploadId: 829810

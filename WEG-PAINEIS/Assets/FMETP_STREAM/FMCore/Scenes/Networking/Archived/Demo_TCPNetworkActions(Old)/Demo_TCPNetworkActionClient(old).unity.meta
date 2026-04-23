@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 565051d5298b44541bb9acc3049cd4c1
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Scenes/Networking/Archived/Demo_TCPNetworkActions(Old)/Demo_TCPNetworkActionClient(old).unity
+  uploadId: 829810

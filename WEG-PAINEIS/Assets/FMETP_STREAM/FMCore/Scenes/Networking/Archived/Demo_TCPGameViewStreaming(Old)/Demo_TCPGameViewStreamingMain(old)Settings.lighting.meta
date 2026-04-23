@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 90e0eb603558943bebac0ecdc5eac071
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Scenes/Networking/Archived/Demo_TCPGameViewStreaming(Old)/Demo_TCPGameViewStreamingMain(old)Settings.lighting
+  uploadId: 829810

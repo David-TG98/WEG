@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: e1e09cbb165076746aa2335c8f840f6c
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Noto Sans Tamil Condensed
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: d1a8c182fa208c34cb540f9b0e1bc5bb, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

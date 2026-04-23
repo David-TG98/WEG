@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a85ef888187d27c4f90435ba3a375f1f, type: 3}
+  m_Name: SO_InteractablesConfig
+  m_EditorClassIdentifier: 
+  duration: 0.5
+  ease: 22
+  detectionRange: 0.1
+  forwardDistance: 2
+  trailObjectDistanceTreshold: 0.2
+  invisibleMaterial: {fileID: 2100000, guid: adb8df81a72b7a64482e980ed43a13d0, type: 2}

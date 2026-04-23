@@ -1,0 +1,304 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Threading;
+using System.Threading.Tasks;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace FMSolution.FMETP
+{
+#if !FM_WEBCAM_DISABLED || POLYSPATIAL_ENABLE_WEBCAM
+    public class WebcamManager : MonoBehaviour
+    {
+        private WebCamDevice[] devices;
+        private WebCamTexture[] webCams;
+        private Texture[] textures;
+
+        public int TargetCamID = 0;
+        public bool useFrontCam = true;
+
+        [TextArea(2, 10)]
+        public string DeviceInfo;
+        public void Action_useFrontCam(bool _value)
+        {
+            useFrontCam = _value;
+            while (!canRestart) return;
+            RestartWebcamAsync();
+        }
+
+        private bool canRestart = true;
+        private async void RestartWebcamAsync()
+        {
+            canRestart = false;
+            Action_StopWebcam();
+            await initAndWaitForWebCamTextureTask();
+            canRestart = true;
+        }
+
+        private WebCamTexture webCamTexture;
+        public WebCamTexture WebCamTexture { get { return webCamTexture; } }
+
+        public Material[] materials;
+        public GameObject[] targetMeshObjects;
+        public GameObject BackgroundQuad;
+
+        private int timeoutFrameCount = 300;
+
+        public Vector2 requestResolution = new Vector2(1280, 720);
+        public Vector2 textureResolution;
+
+
+        private bool isInitWaiting = false;
+
+        private float TextureRatio = 1f;
+        private float ScreenRatio = 1f;
+
+        private Quaternion baseRotation;
+
+        private bool isFlipped;
+        public bool IsFlipped { get { return isFlipped; } }
+
+        [Space]
+        public UnityEventWebcamTexture OnWebcamTextureReady = new UnityEventWebcamTexture();
+
+        // Start is called before the first frame update
+        private void Start()
+        {
+            if (BackgroundQuad != null) baseRotation = BackgroundQuad.transform.localRotation;
+        }
+
+        private void Update()
+        {
+            if (BackgroundQuad != null && webCamTexture != null) CalculateBackgroundQuad();
+
+#if POLYSPATIAL_ENABLE_WEBCAM
+            //https://docs.unity3d.com/Packages/com.unity.polyspatial.visionos@2.1/manual/WebCamTextures.html
+            // Texture may be null if the web camera isn't actively recording
+            // into it.
+            if (webCamTexture != null &&  webCamTexture.isPlaying) Unity.PolySpatial.PolySpatialObjectUtils.MarkDirty(webCamTexture);
+#endif
+            if (webCamTexture != null)
+            {
+                if (webCamTexture.didUpdateThisFrame) OnWebcamTextureReady.Invoke(webCamTexture);
+            }
+        }
+        public void OnApplicationQuit() { Action_StopWebcam(); }
+
+        private void CalculateBackgroundQuad()
+        {
+            Camera cam = Camera.main;
+            ScreenRatio = (float)Screen.width / (float)Screen.height;
+
+            BackgroundQuad.transform.SetParent(cam.transform);
+            BackgroundQuad.transform.localPosition = new Vector3(0f, 0f, cam.farClipPlane / 2f);
+
+            float videoRotationAngle = webCamTexture.videoRotationAngle;
+
+            BackgroundQuad.transform.localRotation = baseRotation * Quaternion.AngleAxis(webCamTexture.videoRotationAngle, Vector3.forward);
+
+            float distance = cam.farClipPlane / 2f;
+            float frustumHeight = 2.0f * distance * Mathf.Tan(cam.fieldOfView * 0.5f * Mathf.Deg2Rad);
+
+            BackgroundQuad.transform.localPosition = new Vector3(0f, 0f, distance);
+            Vector3 QuadScale = new Vector3(1f, frustumHeight, 1f);
+
+            //adjust the scaling for portrait Mode & Landscape Mode
+            if (videoRotationAngle == 0 || videoRotationAngle == 180)
+            {
+                //landscape mode
+                TextureRatio = (float)(webCamTexture.width) / (float)(webCamTexture.height);
+                if (ScreenRatio > TextureRatio)
+                {
+                    float SH = ScreenRatio / TextureRatio;
+                    float TW = TextureRatio * frustumHeight * SH;
+                    float TH = frustumHeight * (webCamTexture.videoVerticallyMirrored ? -1 : 1) * SH;
+                    QuadScale = new Vector3(TW, TH, 1f);
+                }
+                else
+                {
+                    float TW = TextureRatio * frustumHeight;
+                    QuadScale = new Vector3(TW, frustumHeight * (webCamTexture.videoVerticallyMirrored ? -1 : 1), 1f);
+                }
+            }
+            else
+            {
+                //portrait mode
+                TextureRatio = (float)(webCamTexture.height) / (float)(webCamTexture.width);
+                if (ScreenRatio > TextureRatio)
+                {
+                    float SH = ScreenRatio / TextureRatio;
+                    float TW = frustumHeight * -1f * SH;
+                    float TH = TW * (webCamTexture.videoVerticallyMirrored ? 1 : -1) * SH;
+                    QuadScale = new Vector3(TW, TH, 1f);
+                }
+                else
+                {
+                    float TW = TextureRatio * frustumHeight;
+                    QuadScale = new Vector3(frustumHeight * -1f, TW * (webCamTexture.videoVerticallyMirrored ? 1 : -1), 1f);
+                }
+            }
+            BackgroundQuad.transform.localScale = QuadScale;
+        }
+
+        public void Action_StopWebcam()
+        {
+            stop = true;
+            StopAllAsync();
+
+            //if (!enabled || !gameObject.activeSelf) return;
+            if (webCams != null)
+            {
+                for (int i = 0; i < webCams.Length; i++)
+                {
+                    if (webCams[i] != null)
+                    {
+                        if (webCams[i].isPlaying)
+                        {
+                            webCams[i].Stop();
+                            webCams[i] = null;
+                        }
+                        Destroy(webCams[i]);
+                        Destroy(textures[i]);
+                    }
+                }
+            }
+            webCams = null;
+            devices = null;
+            textures = null;
+
+            Destroy(webCamTexture);
+            webCamTexture = null;
+        }
+
+        public void Action_StartWebcam()
+        {
+            if (!enabled || !gameObject.activeSelf) return;
+            if (!isInitWaiting) initAndWaitForWebCamTextureAsync();
+        }
+        private void OnEnable() { Action_StartWebcam(); }
+        private void OnDisable() { Action_StopWebcam(); }
+
+        private async void initAndWaitForWebCamTextureAsync()
+        {
+            cancellationTokenSource_global = new CancellationTokenSource();
+            stop = false;
+            await initAndWaitForWebCamTextureTask();
+        }
+
+        private bool stop = false;
+        private CancellationTokenSource cancellationTokenSource_global;
+        private bool stoppedOrCancelled() { return stop || cancellationTokenSource_global.IsCancellationRequested; }
+        private void StopAllAsync()
+        {
+            if (cancellationTokenSource_global != null)
+            {
+                if (!cancellationTokenSource_global.IsCancellationRequested) cancellationTokenSource_global.Cancel();
+            }
+        }
+
+        private async Task initAndWaitForWebCamTextureTask()
+        {
+            if (isInitWaiting) return;
+            isInitWaiting = true;
+
+            try
+            {
+                await FMCoreTools.AsyncTask.Delay(1);
+                await FMCoreTools.AsyncTask.Yield();
+
+                // Wait for devices to initialize
+                while (!stoppedOrCancelled() && devices == null)
+                {
+                    devices = WebCamTexture.devices;
+                    await FMCoreTools.AsyncTask.Delay(50, cancellationTokenSource_global.Token);
+                }
+
+                if (devices == null || devices.Length == 0)
+                {
+                    isInitWaiting = false;
+                    return;
+                }
+
+                // Validate TargetCamID
+                TargetCamID = Mathf.Clamp(TargetCamID, 0, devices.Length - 1);
+
+                // Select the appropriate camera
+                bool foundCamera = false;
+                for (int i = 0; i < devices.Length; i++)
+                {
+                    if (useFrontCam == devices[i].isFrontFacing)
+                    {
+                        TargetCamID = i;
+                        foundCamera = true;
+                        break;
+                    }
+                }
+                if (!foundCamera) TargetCamID = 0;
+
+                // Initialize WebCamTexture
+                webCams = new WebCamTexture[devices.Length];
+                textures = new Texture[devices.Length];
+
+                webCams[TargetCamID] = new WebCamTexture(devices[TargetCamID].name,
+                    Mathf.RoundToInt(requestResolution.x),
+                    Mathf.RoundToInt(requestResolution.y),
+                    30);
+                textures[TargetCamID] = webCams[TargetCamID];
+                textures[TargetCamID].wrapMode = TextureWrapMode.Repeat;
+
+                webCams[TargetCamID].requestedFPS = 30;
+                webCams[TargetCamID].Play();
+
+                webCamTexture = webCams[TargetCamID];
+                ApplyTextureToMaterials(textures[TargetCamID]);
+
+                // Wait for WebCamTexture to initialize
+                int initFrameCount = Time.frameCount;
+                while (!stoppedOrCancelled() && webCams[TargetCamID].width <= 16)
+                {
+                    if (Time.frameCount - initFrameCount > timeoutFrameCount) break;
+                    await Task.Delay(50, cancellationTokenSource_global.Token);
+                }
+
+                textureResolution = new Vector2(webCams[TargetCamID].width, webCams[TargetCamID].height);
+                isFlipped = webCams[TargetCamID].videoVerticallyMirrored;
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"Error initializing webcam: {ex.Message}");
+            }
+            finally
+            {
+                isInitWaiting = false;
+            }
+        }
+
+        private void ApplyTextureToMaterials(Texture texture)
+        {
+            if (materials != null)
+            {
+                foreach (var mat in materials) mat.mainTexture = texture;
+            }
+
+            if (BackgroundQuad != null)
+            {
+                var renderer = BackgroundQuad.GetComponent<Renderer>();
+                if (renderer != null) renderer.material.mainTexture = texture;
+            }
+
+            if (targetMeshObjects != null)
+            {
+                foreach (var obj in targetMeshObjects)
+                {
+                    var renderer = obj.GetComponent<Renderer>();
+                    if (renderer != null) renderer.material.mainTexture = texture;
+
+                    var rawImage = obj.GetComponent<RawImage>();
+                    if (rawImage != null) rawImage.texture = texture;
+                }
+            }
+        }
+    }
+#endif
+}

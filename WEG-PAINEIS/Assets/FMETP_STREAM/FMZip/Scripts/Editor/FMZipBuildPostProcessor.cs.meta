@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f31848a6a5553404f91a7de1d8f01329
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMZip/Scripts/Editor/FMZipBuildPostProcessor.cs
+  uploadId: 829810

@@ -1,0 +1,19 @@
+# ninja log v5
+230	4587	7799140381126673	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	434a38ab220c07d9
+97	4580	7799140381136780	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	aa02a8c6ee5cd83a
+114	4591	7799140381173127	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	c74bf23eabe21d58
+178	4665	7799140382502650	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	fd8484e313e61b8c
+199	4596	7799140381383914	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	bbef0b5c3a22bc0b
+133	4610	7799140381871474	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	42e412cef91269b6
+152	5348	7799140389091957	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	2112667ca142972b
+61	5880	7799140394282547	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b6f0e6a52b52e1fb
+5881	6522	7799140401244167	C:/Users/david.gasparin/Documents/wmpvr.main/WEG-MontagemDePaineis/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6v421u3b/obj/arm64-v8a/libgame.so	81f26037ac2fbf00
+110	2141	7860675786524004	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	434a38ab220c07d9
+71	2146	7860675786544022	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	aa02a8c6ee5cd83a
+135	2166	7860675786821980	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	bbef0b5c3a22bc0b
+55	2168	7860675786775794	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	c74bf23eabe21d58
+41	2219	7860675787369229	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	42e412cef91269b6
+161	2248	7860675787663482	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	fd8484e313e61b8c
+91	2428	7860675789471670	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	2112667ca142972b
+24	2514	7860675790291596	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b6f0e6a52b52e1fb
+2515	2706	7860675792256377	C:/Users/david.gasparin/Documents/wmpvr.main/WEG-MontagemDePaineis/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6v421u3b/obj/arm64-v8a/libgame.so	81f26037ac2fbf00

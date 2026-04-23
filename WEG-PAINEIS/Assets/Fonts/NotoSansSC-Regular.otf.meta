@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: d05520f37e51fe64aa4a77696a28ed84
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Noto Sans SC
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 06ddc0a30fac9f24bbdbf85bb5a9b1b4, type: 3}
+  - {fileID: 12800000, guid: 01fffcb9c0bc5c84681c81a2b197200a, type: 3}
+  - {fileID: 12800000, guid: 2aff68c304e9c8844b64e386832aed76, type: 3}
+  - {fileID: 12800000, guid: e8b0deb41515370458f324d662894312, type: 3}
+  - {fileID: 12800000, guid: 1c0481d7b28eb4244b0bfbf2dbcb2a2d, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

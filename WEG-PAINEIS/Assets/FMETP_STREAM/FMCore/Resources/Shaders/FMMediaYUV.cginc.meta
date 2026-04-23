@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 881c2f1ef5d4d4ba2aa66068f3549311
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Resources/Shaders/FMMediaYUV.cginc
+  uploadId: 829810

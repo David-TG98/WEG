@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 97ab057bf242547a9b439b46407e8224
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMMedia/Scripts/FMMediaModule/FMAOMCore.cs
+  uploadId: 829810

@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: fbe75c33a6534fe468556be801674aac
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Noto Sans Tamil
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: e843c37247c9c5c46902f7d08d7af397, type: 3}
+  - {fileID: 12800000, guid: f31a127bd58c3ac46813ce15dbc72e5d, type: 3}
+  - {fileID: 12800000, guid: f5045cd721ea1404090b284bbe9433b4, type: 3}
+  - {fileID: 12800000, guid: a5b7ff9c9a83a7148a8e0ac7a0f954d3, type: 3}
+  - {fileID: 12800000, guid: a8395ed011196d442beaa35688518c7a, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a1ae0736c871ee408f12ea639bac333, type: 3}
+  m_Name: Activity_Projeto07
+  m_EditorClassIdentifier: 
+  id: 7
+  projectIcon: {fileID: 21300000, guid: 082ebf8197b07804cae39ad95cc3a17e, type: 3}
+  blueprints:
+  - {fileID: 21300000, guid: 731a0072de9fc8e41bbbc5cf56bc5632, type: 3}
+  - {fileID: 21300000, guid: 38e2ed724cacf42449462ae56479dc73, type: 3}
+  - {fileID: 21300000, guid: 0c955e56d56cae042a4a9ada009f7183, type: 3}
+  - {fileID: 21300000, guid: 8e4fbde09bb0242489b1f88e2276f355, type: 3}
+  cableConnections:
+  - inCode: R1
+    outCode: QT1.1:L1
+  - inCode: S1
+    outCode: QT1.1:L2
+  - inCode: QT1.1:T1
+    outCode: Q31:1
+  - inCode: QT1.1:T2
+    outCode: Q31:3
+  - inCode: Q31:2
+    outCode: T1:H1
+  - inCode: Q31:4
+    outCode: T1:H2
+  - inCode: T1:X1
+    outCode: Q32:1
+  - inCode: BARRA:LO
+    outCode: Q32:2
+  - inCode: T1:X2
+    outCode: BARRA:TERRA
+  - inCode: BARRA:TERRA
+    outCode: BARRA:NO
+  - inCode: BARRA:LO
+    outCode: Q5:1
+  - inCode: BARRA:LO
+    outCode: Q6:1
+  - inCode: Q5:2
+    outCode: Q1:U1
+  - inCode: Q6:2
+    outCode: S1:13
+  - inCode: S1:14
+    outCode: Q1:C3
+  - inCode: S1:13
+    outCode: S2:13
+  - inCode: S2:14
+    outCode: Q1:11
+  - inCode: Q1:14
+    outCode: Q1:C13
+  - inCode: S2:13
+    outCode: S0:11
+  - inCode: S0:12
+    outCode: Q1:D1
+  - inCode: S0:11
+    outCode: KA1:13
+  - inCode: KA1:14
+    outCode: H3:X1
+  - inCode: KA1:13
+    outCode: Q1:21
+  - inCode: Q1:24
+    outCode: H1:X1
+  - inCode: Q1:22
+    outCode: H2:X1
+  - inCode: Q1:21
+    outCode: Q1:95
+  - inCode: Q1:98
+    outCode: KA1:A1
+  - inCode: KA1:A2
+    outCode: H2:X2
+  - inCode: H2:X2
+    outCode: H1:X2
+  - inCode: H1:X2
+    outCode: H3:X2
+  - inCode: H3:X2
+    outCode: Q1:D2
+  - inCode: Q1:D2
+    outCode: Q1:C12
+  - inCode: Q1:C12
+    outCode: Q1:C2
+  - inCode: Q1:C2
+    outCode: Q1:U2
+  - inCode: Q1:U2
+    outCode: BARRA:NO
+  connectionsCSV: {fileID: 4900000, guid: bceaf3607a07e6a439b6183965e73826, type: 3}

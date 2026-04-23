@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a1ae0736c871ee408f12ea639bac333, type: 3}
+  m_Name: Activity_Projeto12
+  m_EditorClassIdentifier: 
+  id: 12
+  projectIcon: {fileID: 21300000, guid: 1e07be899eb0c7346815ed8e82017dc5, type: 3}
+  blueprints:
+  - {fileID: 21300000, guid: f456b9dae8bce5c468cd6681622ee5d5, type: 3}
+  - {fileID: 21300000, guid: 0ddc2f44c2aa56849ad5a12fba2dfe6c, type: 3}
+  - {fileID: 21300000, guid: 0ddc2f44c2aa56849ad5a12fba2dfe6c, type: 3}
+  cableConnections:
+  - inCode: X2:R
+    outCode: Q1:1
+  - inCode: X2:S
+    outCode: Q1:3
+  - inCode: X2:T
+    outCode: Q1:5
+  - inCode: Q1:2
+    outCode: K1:1
+  - inCode: Q1:4
+    outCode: K1:3
+  - inCode: Q1:6
+    outCode: K1:5
+  - inCode: K1:2
+    outCode: A1:R
+  - inCode: K1:4
+    outCode: A1:S
+  - inCode: K1:6
+    outCode: A1:T
+  - inCode: A1:U
+    outCode: X2:U
+  - inCode: A1:V
+    outCode: X2:V
+  - inCode: A1:W
+    outCode: X2:W
+  - inCode: A1:PE
+    outCode: BARRA:TERRA
+  - inCode: A1:6
+    outCode: KA1:14
+  - inCode: KA1:11
+    outCode: A1:7
+  - inCode: BARRA:L+
+    outCode: Q22:1
+  - inCode: BARRA:L-
+    outCode: Q22:3
+  - inCode: Q22:2
+    outCode: A2:A1
+  - inCode: Q22:4
+    outCode: A2:A2
+  - inCode: BARRA:LO
+    outCode: Q21:1
+  - inCode: Q21:2
+    outCode: A1:1
+  - inCode: A1:1
+    outCode: A1:16
+  - inCode: A1:17
+    outCode: KA3:A1
+  - inCode: KA3:A1
+    outCode: H1:X1
+  - inCode: A1:16
+    outCode: KA3:21
+  - inCode: KA3:22
+    outCode: H2:X1
+  - inCode: KA3:21
+    outCode: A1:18
+  - inCode: A1:19
+    outCode: H3:X1
+  - inCode: A1:18
+    outCode: A2:23
+  - inCode: A2:24
+    outCode: KA1:A1
+  - inCode: A2:23
+    outCode: A1:14
+  - inCode: A1:15
+    outCode: A2:13
+  - inCode: A2:14
+    outCode: K1:A1
+  - inCode: K1:A2
+    outCode: KA1:A2
+  - inCode: KA1:A2
+    outCode: H3:X2
+  - inCode: H3:X2
+    outCode: H2:X2
+  - inCode: H2:X2
+    outCode: H1:X2
+  - inCode: H1:X2
+    outCode: KA3:A2
+  - inCode: KA3:A2
+    outCode: A1:2
+  - inCode: A1:2
+    outCode: BARRA:NO
+  connectionsCSV: {fileID: 4900000, guid: 2578360bc61379c42a91225841f0f9bb, type: 3}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 225e6379ad25348c2a14cf1b512913f2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307623
+  packageName: FMETP STREAM 6
+  packageVersion: 6.112
+  assetPath: Assets/FMETP_STREAM/FMCore/Materials/FMChromaKeyMat.mat
+  uploadId: 829810
